@@ -29,7 +29,6 @@
     h_eyebrow: ["Websites · Systems · Digital experiences", "Faqe web · Sisteme · Përvoja dixhitale"], h1a: ["Make your business work", "Bëje biznesin tënd të punojë"],
     h_copy: ["We bring your business online with thoughtful design, powerful websites and digital systems that make everyday work simpler.", "E sjellim biznesin tënd online me dizajn të kujdesshëm, faqe web të fuqishme dhe sisteme dixhitale që e thjeshtojnë punën e përditshme."],
     h_b1: ["Let's build something ↗", "Të ndërtojmë diçka ↗"], h_b2: ["Explore our work", "Shiko punët tona"], h_note: ["WEB DESIGN · AUTOMATION · DIGITAL PLATFORMS", "DIZAJN WEB · AUTOMATIZIM · PLATFORMA DIXHITALE"],
-    fc1: ["Web experiences", "Përvoja web"], fc1s: ["Designed around your customer", "Të dizajnuara rreth klientit tënd"], fc2: ["Connected systems", "Sisteme të lidhura"], fc2s: ["Less repetitive work", "Më pak punë përsëritëse"], fc3: ["Built to grow", "Ndërtuar për t'u rritur"],
     tr_label: ["One digital partner, many possibilities", "Një partner dixhital, shumë mundësi"], tr1: ["WEBSITES", "FAQE WEB"], tr2: ["AUTOMATION", "AUTOMATIZIM"], tr3: ["CRM & PLATFORMS", "CRM & PLATFORMA"], tr4: ["BRANDING", "BRANDING"], tr5: ["DESIGN", "DIZAJN"],
     sv_k: ["What we do", "Çfarë bëjmë"], sv_h: ["Digital tools that move your business forward.", "Mjete dixhitale që çojnë biznesin tënd përpara."], sv_p: ["From a first online presence to connected business operations, we design and build around the way your business works.", "Nga prania e parë online te operacionet e lidhura të biznesit, ne dizajnojmë dhe ndërtojmë sipas mënyrës se si punon biznesi yt."], more: ["Learn more", "Shiko më shumë"],
     ind_k: ["Who we work with", "Me kë punojmë"], ind_h: ["Built around your industry.", "Ndërtuar rreth industrisë tënde."], ind_p: ["Pick your sector to see what a tailored website or system could include.", "Zgjidh sektorin për të parë çfarë mund të përfshijë një faqe ose sistem i përshtatur."], ind_cta: ["Plan this for my business ↗", "Planifikoje për biznesin tim ↗"],
@@ -37,7 +36,7 @@
     f_all: ["All work", "Të gjitha"], f_web: ["Websites", "Faqe web"], f_plat: ["Platforms", "Platforma"], f_brand: ["Brand & design", "Brand & dizajn"], wk_note: ["Want to see a concept for your industry?", "Dëshiron të shohësh një koncept për industrinë tënde?"], wk_link: ["Let's discuss your project →", "Të diskutojmë projektin tënd →"],
     proj_k: ["Concept", "Koncept"], feat: ["Typical features", "Funksionalitete tipike"], proj_cta: ["Discuss a similar concept ↗", "Diskutojmë një koncept të ngjashëm ↗"], visit_page: ["Visit page", "Vizito faqen"],
     ap_k: ["Our approach", "Qasja jonë"], ap_h: ["Clear thinking. Thoughtful building.", "Mendim i qartë. Ndërtim i kujdesshëm."], ap_p: ["No unnecessary complexity. We work with you to understand the challenge, agree on the right solution and deliver something useful.", "Pa kompleksitet të panevojshëm. Punojmë me ty për të kuptuar sfidën, për të rënë dakord për zgjidhjen e duhur dhe për të dorëzuar diçka të dobishme."], ap_b: ["Talk through an idea ↗", "Bisedojmë për një ide ↗"],
-    pc_k: ["Pricing", "Çmimet"], pc_h: ["The right scope for your next step.", "Shtrirja e duhur për hapin tjetër."], pc_p: ["Every business is different. These starting points help frame the conversation; final quotes depend on features, content and integrations.", "Çdo biznes është ndryshe. Këto pika nisjeje ndihmojnë të orientohemi; ofertat përfundimtare varen nga funksionalitetet, përmbajtja dhe integrimet."], pc_note: ["Need design-only work, maintenance or a small automation? We can scope individual services too.", "Të duhet vetëm dizajn, mirëmbajtje apo një automatizim i vogël? Mund të ofrojmë edhe shërbime individuale."], pc_custom: ["Custom quote", "Ofertë e personalizuar"], pc_btn: ["Estimate", "Vlerëso"],
+    pc_k: ["Pricing", "Çmimet"], pc_h: ["The right scope for your next step.", "Shtrirja e duhur për hapin tjetër."], pc_p: ["Every business is different. These starting points help frame the conversation; final quotes depend on features, content and integrations.", "Çdo biznes është ndryshe. Këto pika nisjeje ndihmojnë të orientohemi; ofertat përfundimtare varen nga funksionalitetet, përmbajtja dhe integrimet."], pc_note: ["Need design-only work, maintenance or a small automation? We can scope individual services too.", "Të duhet vetëm dizajn, mirëmbajtje apo një automatizim i vogël? Mund të ofrojmë edhe shërbime individuale."], pc_btn: ["Estimate", "Vlerëso"],
     qt_k: ["Quote calculator", "Kalkulatori i ofertës"], qt_h: ["Get an instant estimate.", "Merr një vlerësim të menjëhershëm."], qt_p: ["Answer a few questions to understand the likely project scope and what may affect the investment. We will discuss the final quote with you.", "Përgjigju disa pyetjeve për të kuptuar shtrirjen e mundshme të projektit dhe faktorët që ndikojnë në investim. Ofertën përfundimtare do ta diskutojmë së bashku."],
     ab_k1: ["A little about Mareva", "Pak për Mareva"], ab_h3: ["Technology should make business feel simpler.", "Teknologjia duhet ta bëjë biznesin më të thjeshtë."], ab_p1: ["We combine design and practical technology to create digital experiences that feel clear, useful and ready to grow.", "Bashkojmë dizajnin dhe teknologjinë praktike për të krijuar përvoja dixhitale të qarta, të dobishme dhe gati për t'u rritur."], ab_k2: ["About us", "Rreth nesh"], ab_h2: ["More than a website. A better way to work.", "Më shumë se një faqe web. Një mënyrë më e mirë për të punuar."],
     ab_p2: ["MAREVA is a digital studio for businesses that want to build a stronger online presence and make better use of technology. We bring websites, design, automation, CRM and digital platforms together under one roof.", "MAREVA është një studio dixhitale për biznese që duan një prani më të fortë online dhe një përdorim më të mirë të teknologjisë. Bashkojmë faqet web, dizajnin, automatizimin, CRM-në dhe platformat dixhitale nën një çati."],
@@ -51,15 +50,15 @@
     tab_msg: ["Send a message", "Dërgo mesazh"], tab_book: ["Book a free call", "Rezervo një thirrje falas"], l_name: ["Your name", "Emri yt"], l_email: ["Email address", "Adresa e email-it"], l_phone: ["Phone (optional)", "Telefon (opsional)"], l_biz: ["Business name (optional)", "Emri i biznesit (opsional)"], l_service: ["What are you interested in?", "Çfarë të intereson?"], l_msg: ["Tell us about your project", "Na trego për projektin tënd"], ph_name: ["Name", "Emri"], ph_msg: ["What would you like to build or improve?", "Çfarë dëshiron të ndërtosh ose të përmirësosh?"], btn_email: ["Send by email ↗", "Dërgo me email ↗"], btn_wa: ["Send on WhatsApp", "Dërgo në WhatsApp"],
     note_mail: ["This form opens your email app with your message ready to send. This website does not store your details.", "Ky formular hap aplikacionin e email-it me mesazhin gati për dërgim. Kjo faqe nuk i ruan të dhënat e tua."], note_api: ["Your message is sent securely to our team.", "Mesazhi yt dërgohet në mënyrë të sigurt te ekipi ynë."],
     bk_day: ["Pick a day", "Zgjidh një ditë"], bk_time: ["Pick a time (Albania time)", "Zgjidh orarin (ora e Shqipërisë)"], bk_topic: ["What do you want to discuss?", "Çfarë dëshiron të diskutosh?"], bk_btn: ["Request this slot ↗", "Kërko këtë orar ↗"], bk_note: ["A short, free conversation. We confirm your slot by reply.", "Një bisedë e shkurtër dhe falas. Orarin e konfirmojmë me përgjigje."],
-    ft_p: ["Websites, automation, digital platforms and design for businesses ready to move forward.", "Faqe web, automatizim, platforma dixhitale dhe dizajn për biznese që janë gati të ecin përpara."], ft_c1: ["Explore", "Eksploro"], ft_c2: ["Services", "Shërbimet"], ft_c3: ["Connect", "Lidhu"], ft_web: ["Websites", "Faqe web"], ft_auto: ["Automation", "Automatizim"], ft_crm: ["CRM & platforms", "CRM & platforma"], ft_design: ["Design", "Dizajn"], ft_start: ["Start a project", "Nis një projekt"], ft_rights: ["All rights reserved.", "Të gjitha të drejtat e rezervuara."], ft_tag: ["Digital, made purposeful.", "Dixhital, me qëllim."],
-    svc_k: ["Service", "Shërbim"], incl: ["What's included", "Çfarë përfshihet"], modal_cta: ["Get a quote for this ↗", "Merr ofertë për këtë ↗"],
-    q1t: ["What do you need?", "Çfarë të duhet?"], q1s: ["Select one or more. You can change this anytime.", "Zgjidh një ose më shumë. Mund ta ndryshosh në çdo kohë."], q2t: ["Customise the scope", "Përshtat shtrirjen"], q2s: ["Tell us a bit more so the estimate fits your project.", "Na trego pak më shumë që vlerësimi t'i përshtatet projektit."], q3t: ["Almost there", "Pothuajse mbarove"], q3s: ["Leave your details and we'll reply with a clear proposal.", "Lër të dhënat e tua dhe do të të përgjigjemi me një propozim të qartë."],
+    ft_p: ["Websites, automation, digital platforms and design for businesses ready to move forward.", "Faqe web, automatizim, platforma dixhitale dhe dizajn për biznese që janë gati të ecin përpara."], ft_c1: ["Explore", "Eksploro"], ft_c2: ["Services", "Shërbimet"], ft_c3: ["Connect", "Lidhu"], ft_web: ["Website development", "Zhvillim faqesh web"], ft_auto: ["Business automation", "Automatizim biznesi"], ft_plat: ["Digital platforms", "Platforma dixhitale"], ft_crm: ["CRM solutions", "Zgjidhje CRM"], ft_design: ["Brand & visual design", "Brand dhe dizajn vizual"], ft_support: ["Ongoing support", "Mbështetje e vazhdueshme"], ft_start: ["Start a project", "Nis një projekt"], ft_instagram: ["Instagram", "Instagram"], ft_rights: ["All rights reserved.", "Të gjitha të drejtat e rezervuara."], ft_tag: ["Digital, made purposeful.", "Dixhital, me qëllim."],
+    svc_k: ["Service", "Shërbim"], incl: ["What's included", "Çfarë përfshihet"], svc_info: ["More info", "Më shumë informacion"],
+    q1t: ["What do you need?", "Çfarë të duhet?"], q1s: ["Select one or more. You can change this anytime.", "Zgjidh një ose më shumë. Mund ta ndryshosh në çdo kohë."], q2t: ["Customise the scope", "Përshtat shtrirjen"], q2s: ["Tell us a bit more so the estimate fits your project.", "Na trego pak më shumë që vlerësimi t'i përshtatet projektit."], q3t: ["Almost there", "Pothuajse mbarove"], q3s: ["Leave your details and we'll reply with a clear proposal.", "Lër të dhënat e tua dhe do të të përgjigjemi me një propozim të qartë."], plan_selected: ["Selected plan", "Paketa e zgjedhur"], plan_adjust: ["You can adjust the included services and scope below.", "Mund t'i përshtasësh shërbimet e përfshira dhe shtrirjen më poshtë."],
     next: ["Continue", "Vazhdo"], back: ["Back", "Mbrapa"], q_pages: ["Number of pages", "Numri i faqeve"], q_langs: ["Languages", "Gjuhët"], q_feat: ["Extra features", "Funksionalitete shtesë"], q_time: ["Timeline", "Afati"], q_std: ["Standard", "Standard"], q_rush: ["Faster (+20%)", "Më shpejt (+20%)"], q_care: ["Monthly care & support", "Mirëmbajtje dhe mbështetje mujore"], q_care_h: ["Updates, backups, small improvements", "Përditësime, kopje rezervë, përmirësime të vogla"], pages_u: ["pages", "faqe"],
     est_t: ["Project scope guide", "Udhëzues për shtrirjen e projektit"], est_none: ["Choose a service to see guidance", "Zgjidh një shërbim për të parë udhëzimin"], est_note: ["This is a scope guide, not a price or quote. The final proposal depends on your content, integrations, design needs and project goals.", "Ky është udhëzues për shtrirjen, jo çmim apo ofertë. Propozimi përfundimtar varet nga përmbajtja, integrimet, nevojat e dizajnit dhe qëllimet e projektit."], est_month: ["Monthly support selected", "Është zgjedhur mbështetja mujore"], est_reset: ["Start over", "Fillo nga e para"], hint_starter: ["A focused starting project", "Projekt fillestar me fokus të qartë"], hint_growth: ["A broader business solution", "Zgjidhje më e gjerë për biznesin"], hint_advanced: ["A more involved custom build", "Zgjidhje e personalizuar më komplekse"], hint_factors: ["Scope factors", "Faktorët e shtrirjes"], hint_features: ["Your selections help us understand the pages, languages, features and delivery speed involved.", "Zgjedhjet e tua na ndihmojnë të kuptojmë faqet, gjuhët, funksionalitetet dhe afatin e realizimit."],
-    m_name: ["Name", "Emri"], m_email: ["Email", "Email"], m_phone: ["Phone", "Telefon"], m_biz: ["Business", "Biznesi"], m_service: ["Interested in", "I interesuar për"], m_msg: ["Message", "Mesazhi"], m_range: ["Indicative range", "Intervali orientues"], m_sel: ["Services", "Shërbimet"], m_enq: ["enquiry", "kërkesë"], m_quote: ["Project estimate request", "Kërkesë për vlerësim projekti"], m_book: ["Free consultation request", "Kërkesë për konsultë falas"], m_date: ["Preferred day", "Dita e preferuar"], m_time: ["Time", "Ora"], m_notes: ["Notes", "Shënime"], m_none: ["Not provided", "Nuk është dhënë"],
+    m_name: ["Name", "Emri"], m_email: ["Email", "Email"], m_phone: ["Phone", "Telefon"], m_biz: ["Business", "Biznesi"], m_service: ["Interested in", "I interesuar për"], m_msg: ["Message", "Mesazhi"], m_range: ["Indicative range", "Intervali orientues"], m_sel: ["Services", "Shërbimet"], m_enq: ["enquiry", "kërkesë"], m_quote: ["Project estimate request", "Kërkesë për vlerësim projekti"], m_plan: ["Selected plan", "Paketa e zgjedhur"], m_book: ["Free consultation request", "Kërkesë për konsultë falas"], m_date: ["Preferred day", "Dita e preferuar"], m_time: ["Time", "Ora"], m_notes: ["Notes", "Shënime"], m_none: ["Not provided", "Nuk është dhënë"],
     t_open: ["Opening your email app…", "Po hapet aplikacioni i email-it…"], t_sent: ["Thank you — your message was sent.", "Faleminderit — mesazhi u dërgua."], t_pick: ["Please pick a day and a time first.", "Zgjidh fillimisht një ditë dhe një orar."], t_fill: ["Please fill in the required fields.", "Plotëso fushat e detyrueshme."],
     fd_k: ["Not sure where to start?", "Nuk e di nga të nisësh?"], fd_h: ["Find the right package in 30 seconds.", "Gjej paketën e duhur për 30 sekonda."], fd_p: ["Answer four quick questions and we'll recommend a starting point.", "Përgjigju katër pyetjeve të shpejta dhe do të të rekomandojmë një pikënisje."], pc_quiz: ["Not sure which one? Take the quick quiz →", "Nuk je i sigurt cilën të zgjedhësh? Bëj kuizin e shpejtë →"],
-    fd_q: ["Question", "Pyetja"], fd_of: ["of", "nga"], fd_rec: ["We recommend", "Të rekomandojmë"], fd_based: ["Based on your answers", "Bazuar në përgjigjet e tua"], fd_est: ["Estimate this package ↗", "Vlerëso këtë paketë ↗"], fd_talk: ["Talk to us about it", "Flasim për këtë"], fd_redo: ["Retake the quiz", "Përsërit kuizin"],
+    fd_q: ["Question", "Pyetja"], fd_of: ["of", "nga"], fd_rec: ["We recommend", "Të rekomandojmë"], fd_based: ["Based on your answers", "Bazuar në përgjigjet e tua"], fd_talk: ["Talk to us about it", "Flasim për këtë"], fd_redo: ["Retake the quiz", "Përsërit kuizin"],
     wa_chat: ["Chat on WhatsApp", "Bisedo në WhatsApp"], wa_pop_t: ["MAREVA Digital Studio", "MAREVA Studio Dixhitale"], wa_pop: ["Hi 👋 Not sure what you need? Ask us anything on WhatsApp.", "Përshëndetje 👋 Nuk e di çfarë të duhet? Na pyet çdo gjë në WhatsApp."], wa_msg: ["Hi MAREVA! I'd like to talk about a project.", "Përshëndetje MAREVA! Do të doja të flisja për një projekt."],
     rot: [["smarter.", "faster.", "simpler.", "online."], ["më zgjuar.", "më shpejt.", "më thjeshtë.", "online."]]
   };
@@ -138,8 +137,13 @@
   let rotTimer, rotI = 0;
   function startRot() {
     clearInterval(rotTimer); const el = $('#rot'), words = L(T.rot); rotI = 0; el.textContent = words[0];
-    if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-    rotTimer = setInterval(() => { el.classList.add('out'); setTimeout(() => { rotI = (rotI + 1) % words.length; el.textContent = words[rotI]; el.classList.remove('out') }, 300) }, 2600);
+    rotTimer = setInterval(() => {
+      if (matchMedia('(prefers-reduced-motion:reduce)').matches) {
+        rotI = (rotI + 1) % words.length; el.textContent = words[rotI];
+        return;
+      }
+      el.classList.add('out'); setTimeout(() => { rotI = (rotI + 1) % words.length; el.textContent = words[rotI]; el.classList.remove('out') }, 300);
+    }, 2600);
   }
 
   /* ============ modal / toast ============ */
@@ -162,7 +166,7 @@
   }
   function openService(id) {
     const s = SVC.find(x => x.id === id); if (!s) return;
-    openModal(`<div class="kicker">${tx('svc_k')}</div><h3>${L(s.t)}</h3><p>${L(s.d)}</p><h4>${tx('incl')}</h4><ul class="ind-list">${L(s.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><button class="btn btn-gold" data-cta="svc:${s.id}">${tx('modal_cta')}</button></div>`);
+    openModal(`<div class="kicker">${tx('svc_k')}</div><h3>${L(s.t)}</h3><p>${L(s.d)}</p><h4>${tx('incl')}</h4><ul class="ind-list">${L(s.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><a class="btn btn-ghost" href="service.html?service=${encodeURIComponent(s.id)}">${tx('svc_info')}</a></div>`);
   }
   $('#serviceGrid').addEventListener('click', e => { const c = e.target.closest('[data-svc]'); if (c) openService(c.dataset.svc) });
   $('#serviceGrid').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { const c = e.target.closest('[data-svc]'); if (c) { e.preventDefault(); openService(c.dataset.svc) } } });
@@ -217,9 +221,9 @@
 
   /* ============ pricing packages ============ */
   function renderPricing() {
-    $('#priceGrid').innerHTML = PKG.map(p => `<article class="price-card ${p.feat ? 'featured' : ''}"><div class="price-label">${L(p.l)}</div><h3>${p.id}</h3><div class="price-amount">${tx('pc_custom')}</div><p>${L(p.d)}</p><ul>${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><a class="btn ${p.feat ? 'btn-gold' : ''}" href="#quote" data-plan="${p.id}">${tx('pc_btn')} ${p.id} ↗</a></article>`).join('');
+    $('#priceGrid').innerHTML = PKG.map(p => `<article class="price-card ${p.feat ? 'featured' : ''}"><div class="price-label">${L(p.l)}</div><h3>${p.id}</h3><p>${L(p.d)}</p><ul>${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><a class="btn ${p.feat ? 'btn-gold' : ''}" href="#quote" data-plan="${p.id}">${tx('pc_btn')} ${p.id} ↗</a></article>`).join('');
   }
-  $('#priceGrid').addEventListener('click', e => { const a = e.target.closest('[data-plan]'); if (!a) return; e.preventDefault(); presetQuote(PKG.find(p => p.id === a.dataset.plan).p) });
+  $('#priceGrid').addEventListener('click', e => { const a = e.target.closest('[data-plan]'); if (!a) return; e.preventDefault(); const p = PKG.find(p => p.id === a.dataset.plan); presetQuote(p.p, p.id) });
 
   /* ============ FAQ with search ============ */
   let faqOpen = -1;
@@ -268,7 +272,6 @@
   };
   const F = { a: [] };
   function scoreFinder() { const s = { Launch: 0, Connect: 0, Platform: 0 }; F.a.forEach((ai, qi) => { const sc = QZ[qi].o[ai].s; for (const k in sc) s[k] += sc[k] }); return ['Launch', 'Platform'].reduce((b, k) => s[k] > s[b] ? k : b, 'Connect') }
-  function finderPreset(pk) { let base = [...PKG.find(x => x.id === pk).p]; const sv = QZ[0].o[F.a[0]].sv; if (sv === 'shop') base = base.map(x => x === 'web' ? 'shop' : x); if (sv === 'brand' && !base.includes('brand')) base.push('brand'); return base }
   function finderMsg(pk) { const ans = F.a.map((ai, qi) => L(QZ[qi].o[ai].l)).join('; '); return lang === 'sq' ? `Përshëndetje MAREVA! Kuizi i paketave më rekomandoi: ${pk}. Përgjigjet e mia: ${ans}.` : `Hi MAREVA! The package quiz recommended: ${pk}. My answers: ${ans}.` }
   function renderFinder() {
     const box = $('#finderBox'), n = QZ.length, k = F.a.length;
@@ -279,18 +282,19 @@
       return;
     }
     const pk = scoreFinder(), p = PKG.find(x => x.id === pk);
-    box.innerHTML = bars + `<div class="fd-result"><div class="kicker">${tx('fd_rec')}</div><h3>${pk}</h3><p class="fd-why">${L(PKGWHY[pk])}</p><ul class="ind-list">${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="fd-based"><small>${tx('fd_based')}</small><div class="fd-chips">${F.a.map((ai, qi) => `<span>${L(QZ[qi].o[ai].l)}</span>`).join('')}</div></div><div class="actions"><button type="button" class="btn btn-gold" data-fd="est">${tx('fd_est')}</button><button type="button" class="btn btn-navy" data-fd="talk">${tx('fd_talk')}</button>${CONFIG.whatsapp ? `<button type="button" class="btn btn-ghost" data-fd="wa"><svg class="wa-i"><use href="#waI"/></svg>${tx('wa_chat')}</button>` : ''}<button type="button" class="btn btn-ghost" data-fd="redo">↺ ${tx('fd_redo')}</button></div></div>`;
+    box.innerHTML = bars + `<div class="fd-result"><div class="kicker">${tx('fd_rec')}</div><h3>${pk}</h3><p class="fd-why">${L(PKGWHY[pk])}</p><ul class="ind-list">${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="fd-based"><small>${tx('fd_based')}</small><div class="fd-chips">${F.a.map((ai, qi) => `<span>${L(QZ[qi].o[ai].l)}</span>`).join('')}</div></div><div class="actions"><button type="button" class="btn btn-navy" data-fd="talk">${tx('fd_talk')}</button>${CONFIG.whatsapp ? `<button type="button" class="btn btn-ghost" data-fd="wa"><svg class="wa-i"><use href="#waI"/></svg>${tx('wa_chat')}</button>` : ''}<button type="button" class="btn btn-ghost" data-fd="redo">↺ ${tx('fd_redo')}</button></div></div>`;
   }
   $('#finderBox').addEventListener('click', e => {
     const c = e.target.closest('[data-f]'); if (c) { F.a.push(+c.dataset.f); renderFinder(); return }
     const b = e.target.closest('[data-fd]'); if (!b) return; const k = b.dataset.fd;
     if (k === 'back') { F.a.pop(); renderFinder() }
     else if (k === 'redo') { F.a = []; renderFinder() }
-    else { const pk = scoreFinder(); if (k === 'est') presetQuote(finderPreset(pk)); else if (k === 'talk') prefill('unsure', finderMsg(pk)); else if (k === 'wa') waOpen(finderMsg(pk)) }
+    else if (k === 'talk') prefill('unsure', finderMsg(scoreFinder()));
+    else if (k === 'wa') waOpen(finderMsg(scoreFinder()));
   });
 
   /* ============ quote calculator ============ */
-  const Q = { step: 0, svc: new Set(), pages: 5, langs: 1, feat: new Set(), rush: false, care: false, c: { name: '', email: '', phone: '', business: '', notes: '' } };
+  const Q = { step: 0, svc: new Set(), plan: '', pages: 5, langs: 1, feat: new Set(), rush: false, care: false, c: { name: '', email: '', phone: '', business: '', notes: '' } };
   const hasSite = () => Q.svc.has('web') || Q.svc.has('shop');
   function calc() {
     let lo = 0, hi = 0; Q.svc.forEach(s => { lo += PRICE[s][0]; hi += PRICE[s][1] });
@@ -326,11 +330,12 @@
     $('#estimate').innerHTML = `<small>${tx('est_t')}</small><div class="est-amt ${has ? '' : 'empty'}">${hint}</div><div class="est-sub">${has && Q.care ? tx('est_month') : ''}</div><h4 class="est-list-heading">${tx('hint_factors')}</h4><ul class="est-list">${summaryLines().map(l => `<li>${l}</li>`).join('')}</ul><p class="est-note">${has ? tx('hint_features') + ' ' : ''}${tx('est_note')}</p>${has ? `<button type="button" class="est-reset" id="estReset">↺ ${tx('est_reset')}</button>` : ''}`;
     tweenId++;
   }
-  function resetQ() { Q.step = 0; Q.svc = new Set(); Q.pages = 5; Q.langs = 1; Q.feat = new Set(); Q.rush = false; Q.care = false; renderQuote() }
-  function presetQuote(list) { resetQ(); list.forEach(s => Q.svc.add(s)); Q.step = 1; renderQuote(); $('#quote').scrollIntoView({ behavior: 'smooth' }) }
+  function resetQ() { Q.step = 0; Q.svc = new Set(); Q.plan = ''; Q.pages = 5; Q.langs = 1; Q.feat = new Set(); Q.rush = false; Q.care = false; renderQuote() }
+  function presetQuote(list, planName = '') { resetQ(); Q.plan = planName; list.forEach(s => Q.svc.add(s)); Q.step = 1; renderQuote(); $('#quote').scrollIntoView({ behavior: 'smooth' }) }
   function renderQuote() {
     const m = $('#wizMain');
     let h = `<div class="wiz-steps">${[0, 1, 2].map(i => `<span class="wiz-step ${i <= Q.step ? 'done' : ''}"></span>`).join('')}</div>`;
+    if (Q.plan) h += `<div class="selected-plan-note"><div><span>${tx('plan_selected')}</span><strong>${Q.plan}</strong></div><p>${tx('plan_adjust')}</p></div>`;
     if (Q.step === 0) {
       h += `<h3 class="wiz-title">${tx('q1t')}</h3><p class="wiz-sub">${tx('q1s')}</p><div class="choice-grid">${SVCQ.map(s => `<button type="button" class="choice ${Q.svc.has(s.id) ? 'sel' : ''}" data-q="svc" data-v="${s.id}" aria-pressed="${Q.svc.has(s.id)}"><b>${s.ic} ${L(s.t)}</b><span>${L(s.h)}</span></button>`).join('')}</div><div class="wiz-nav"><span></span><button type="button" class="btn btn-gold" data-q="next" ${Q.svc.size ? '' : 'disabled'}>${tx('next')} →</button></div>`;
     } else if (Q.step === 1) {
@@ -368,10 +373,10 @@
   $('#estimate').addEventListener('click', e => { if (e.target.id === 'estReset') resetQ() });
   function quoteMessage() {
     const c = Q.c;
-    return [`${tx('m_quote')}`, '', `${tx('m_name')}: ${c.name}`, `${tx('m_email')}: ${c.email}`, `${tx('m_phone')}: ${c.phone || tx('m_none')}`, `${tx('m_biz')}: ${c.business || tx('m_none')}`, '', ...summaryLines().map(l => `- ${l}`), c.notes ? `\n${tx('m_notes')}: ${c.notes}` : ''].join('\n');
+    return [`${tx('m_quote')}`, '', ...(Q.plan ? [`${tx('m_plan')}: ${Q.plan}`, ''] : []), `${tx('m_name')}: ${c.name}`, `${tx('m_email')}: ${c.email}`, `${tx('m_phone')}: ${c.phone || tx('m_none')}`, `${tx('m_biz')}: ${c.business || tx('m_none')}`, '', ...summaryLines().map(l => `- ${l}`), c.notes ? `\n${tx('m_notes')}: ${c.notes}` : ''].join('\n');
   }
   function quoteValid() { const f = $('#quoteForm'); if (!f) return false; if (f.elements.website.value) return false; if (!f.reportValidity()) { return false } return true }
-  $('#wizMain').addEventListener('submit', e => { if (e.target.id !== 'quoteForm') return; e.preventDefault(); if (!quoteValid()) return; deliver(`MAREVA ${tx('m_quote')}`, quoteMessage(), { name: Q.c.name, email: Q.c.email }) });
+  $('#wizMain').addEventListener('submit', e => { if (e.target.id !== 'quoteForm') return; e.preventDefault(); if (!quoteValid()) return; const subject = `MAREVA ${tx('m_quote')}${Q.plan ? ` - ${Q.plan}` : ''}`; deliver(subject, quoteMessage(), { name: Q.c.name, email: Q.c.email }) });
   $('#wizMain').addEventListener('click', e => { if (e.target.id === 'quoteWa' && quoteValid()) waOpen(quoteMessage()) });
 
   /* ============ sending (endpoint → mailto fallback / WhatsApp) ============ */
@@ -539,15 +544,8 @@
       });
       g.addEventListener('pointerout', e => { const c = e.target.closest(cls); if (c && !c.contains(e.relatedTarget)) { c.style.transition = 'transform .4s ease'; c.style.transform = '' } });
     });
-    const heroEl = $('.hero'), art = $('.hero-art');
-    heroEl.addEventListener('pointermove', e => { const r = heroEl.getBoundingClientRect(); art.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5) * 26 + 'px'); art.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5) * 20 + 'px') });
-    heroEl.addEventListener('pointerleave', () => { art.style.setProperty('--px', '0px'); art.style.setProperty('--py', '0px') });
   }
   $$('.section-head,.intro,.about-copy,.contact-copy,.cta-inner,.faq-search').forEach(e => e.classList.add('reveal'));
-  const heroImage = $('.hero-image');
-  if (heroImage) heroImage.addEventListener('load', () => {
-    if (heroImage.naturalWidth) $('.hero-image-fallback').hidden = true;
-  });
 
   // Show the offer once per browser tab session, not on every refresh.
   const promo = $('#promoPopup');
@@ -558,6 +556,27 @@
   }
   if (promoClose) promoClose.addEventListener('click', closePromo);
   if (promo) {
+    const countdown = $('#promoCountdown');
+    const countdownUnits = {
+      days: $('#promoDays'),
+      hours: $('#promoHours'),
+      minutes: $('#promoMinutes'),
+      seconds: $('#promoSeconds')
+    };
+    const now = new Date();
+    const countdownTarget = new Date(now.getFullYear(), 11, 25);
+    if (countdownTarget <= now) countdownTarget.setFullYear(countdownTarget.getFullYear() + 1);
+    function updateCountdown() {
+      if (!countdown) return;
+      const totalSeconds = Math.max(0, Math.floor((countdownTarget.getTime() - Date.now()) / 1000));
+      countdownUnits.days.textContent = String(Math.floor(totalSeconds / 86400));
+      countdownUnits.hours.textContent = String(Math.floor((totalSeconds % 86400) / 3600));
+      countdownUnits.minutes.textContent = String(Math.floor((totalSeconds % 3600) / 60));
+      countdownUnits.seconds.textContent = String(totalSeconds % 60);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
     let seen = false;
     try { seen = sessionStorage.getItem('mareva-promo-seen') === '1'; } catch (e) { }
     if (!seen) setTimeout(() => {

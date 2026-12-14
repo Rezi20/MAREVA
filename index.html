@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="logoM.png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="has-fab">
   <div class="digital-overlay" id="promoPopup" hidden>
     <div class="digital-popup" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
       <button class="digital-close" id="promoClose" type="button" aria-label="Close offer">×</button>
@@ -22,7 +22,13 @@
         <h2 id="promoTitle">GO <span>DIGITAL.</span></h2>
         <div class="discount-box"><span class="discount-number">20</span><div class="discount-side"><strong>%</strong><small>OFF</small></div></div>
         <h3>YOUR FIRST DIGITAL PROJECT</h3>
-        <p class="digital-description">Websites, automation &amp; digital solutions built to grow your business.</p>
+        <p class="promo-countdown-label">UNTIL 25 DECEMBER</p>
+        <div class="promo-countdown" id="promoCountdown" role="timer" aria-label="Time remaining until December 25">
+          <div class="promo-countdown-unit"><span id="promoDays">0</span><small>DAYS</small></div>
+          <div class="promo-countdown-unit"><span id="promoHours">0</span><small>HOURS</small></div>
+          <div class="promo-countdown-unit"><span id="promoMinutes">0</span><small>MINUTES</small></div>
+          <div class="promo-countdown-unit"><span id="promoSeconds">0</span><small>SECONDS</small></div>
+        </div>
         <a href="#services" class="digital-button" id="promoCta">LET'S TALK ↗</a>
         <div class="digital-footer">WEB DESIGN · DEVELOPMENT · AUTOMATION</div>
       </div>
@@ -68,14 +74,8 @@
           <div class="hero-note" data-i18n="h_note">WEB DESIGN · AUTOMATION · DIGITAL PLATFORMS</div>
         </div>
         <div class="hero-art hero-art-image">
-          <!-- Replace assets/hero-image.jpg with your own image to change the homepage visual. -->
-          <img class="hero-image" src="" alt="MAREVA digital studio visual" onerror="this.hidden=true">
-          <div class="hero-image-fallback" aria-hidden="true">
-            <div class="orbit"><span class="sat"></span><span class="sat s2"></span><div class="orbit-core">M.</div></div>
-            <div class="float-card fc1"><b data-i18n="fc1">Web experiences</b><span data-i18n="fc1s">Designed around your customer</span></div>
-            <div class="float-card fc2"><b data-i18n="fc2">Connected systems</b><span data-i18n="fc2s">Less repetitive work</span></div>
-            <div class="float-card fc3" data-i18n="fc3">Built to grow</div>
-          </div>
+          <!-- Replace homepage photo.png to change the homepage visual. -->
+          <img class="hero-image" src="homepage photo.png" alt="Website and mobile designs with an enquiry automation workflow">
         </div>
       </div>
     </section>
@@ -205,8 +205,7 @@
                 useful and ready to grow.</p>
             </div>
             <div class="about-panel-face about-panel-back" id="aboutPanelBack" aria-hidden="true">
-              <img src="https://asset.gecdesigns.com/img/visiting-card-templates/minimalistic-geometric-business-card-template-1680969334924-cover.webp"
-                alt="Minimal geometric business card design" loading="lazy" decoding="async">
+              <img src="business card.png" alt="MAREVA navy-and-gold business card mockup" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -318,14 +317,18 @@
               href="#pricing" data-i18n="nav_pricing">Pricing</a>
           </div>
           <div class="footer-col">
-            <h4 data-i18n="ft_c2">Services</h4><a href="#services" data-i18n="ft_web">Websites</a><a href="#services"
-              data-i18n="ft_auto">Automation</a><a href="#services" data-i18n="ft_crm">CRM & platforms</a><a
-              href="#services" data-i18n="ft_design">Design</a>
+            <h4 data-i18n="ft_c2">Services</h4><a href="service.html?service=web" data-i18n="ft_web">Website development</a><a
+              href="service.html?service=auto" data-i18n="ft_auto">Business automation</a><a
+              href="service.html?service=plat" data-i18n="ft_plat">Digital platforms</a><a
+              href="service.html?service=crm" data-i18n="ft_crm">CRM solutions</a><a
+              href="service.html?service=brand" data-i18n="ft_design">Brand &amp; visual design</a><a
+              href="service.html?service=support" data-i18n="ft_support">Ongoing support</a>
           </div>
           <div class="footer-col">
             <h4 data-i18n="ft_c3">Connect</h4><a href="#contact" data-i18n="nav_contact">Contact us</a><a href="#quote"
               data-i18n="ft_start">Start a project</a><a class="wa-only wa-link" hidden target="_blank"
-              rel="noopener">WhatsApp</a>
+              rel="noopener">WhatsApp</a><a href="https://www.instagram.com/marevadigitals/" target="_blank"
+              rel="noopener noreferrer" data-i18n="ft_instagram">Instagram</a>
           </div>
         </div>
       </div>
@@ -340,6 +343,14 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="instagram-fab" href="https://www.instagram.com/marevadigitals/" target="_blank"
+    rel="noopener noreferrer" aria-label="Visit MAREVA on Instagram" title="Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+      <circle cx="12" cy="12" r="4"></circle>
+      <circle class="instagram-dot" cx="18" cy="6" r="1"></circle>
+    </svg>
+  </a>
   <a class="fab wa-only wa-link" id="waFab" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg
       class="wa-i">
       <use href="#waI" />
