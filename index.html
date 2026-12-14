@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e50">
+  <meta name="description"
+    content="Mareva creates thoughtful websites, digital platforms, CRM systems, automation and brand design for ambitious businesses.">
+  <title>MAREVA — Digital, made purposeful.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="digital-overlay" id="promoPopup" hidden>
+    <div class="digital-popup" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+      <button class="digital-close" id="promoClose" type="button" aria-label="Close offer">×</button>
+      <div class="digital-grid" aria-hidden="true"></div>
+      <div class="digital-content">
+        <div class="digital-badge"><span class="status-dot"></span> EXCLUSIVE NEW CLIENT OFFER</div>
+        <p class="digital-intro">YOUR BUSINESS. YOUR NEXT LEVEL.</p>
+        <h2 id="promoTitle">GO <span>DIGITAL.</span></h2>
+        <div class="discount-box"><span class="discount-number">20</span><div class="discount-side"><strong>%</strong><small>OFF</small></div></div>
+        <h3>YOUR FIRST DIGITAL PROJECT</h3>
+        <p class="digital-description">Websites, automation &amp; digital solutions built to grow your business.</p>
+        <a href="#services" class="digital-button" id="promoCta">LET'S TALK ↗</a>
+        <div class="digital-footer">WEB DESIGN · DEVELOPMENT · AUTOMATION</div>
+      </div>
+    </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="waI" viewBox="0 0 24 24">
+      <path
+        d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z" />
+    </symbol>
+  </svg>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Mareva home"><span class="brand-mark">M</span><span>MAREVA<small>DIGITAL
+            STUDIO</small></span></a>
+      <nav class="links" id="mainNav" aria-label="Main navigation">
+        <a href="#services" data-i18n="nav_services">Services</a><a href="#industries"
+          data-i18n="nav_industries">Industries</a><a href="#work" data-i18n="nav_work">Our work</a><a href="#pricing"
+          data-i18n="nav_pricing">Pricing</a><a href="#about" data-i18n="nav_about">About us</a><a href="#contact"
+          data-i18n="nav_contact">Contact us</a><a class="nav-cta" href="#quote" data-i18n="nav_cta">Get a quote ↗</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en"
+          class="on">EN</button><button type="button" data-lang="sq">SQ</button></div>
+      <button class="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="dots" aria-hidden="true"><i style="left:6%;top:78%"></i><i
+          style="left:17%;top:62%;animation-delay:-3s"></i><i style="left:29%;top:88%;animation-delay:-6s"></i><i
+          style="left:44%;top:70%;animation-delay:-1.5s"></i><i style="left:58%;top:90%;animation-delay:-4.5s"></i><i
+          style="left:71%;top:66%;animation-delay:-7s"></i><i style="left:83%;top:84%;animation-delay:-2.2s"></i><i
+          style="left:92%;top:60%;animation-delay:-5.4s"></i></div>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="h_eyebrow">Websites · Systems · Digital experiences</div>
+          <h1><span data-i18n="h1a">Make your business work</span> <em class="rot" id="rot">smarter.</em></h1>
+          <p class="hero-copy" data-i18n="h_copy">We bring your business online with thoughtful design, powerful
+            websites and digital systems that make everyday work simpler.</p>
+          <div class="actions"><a class="btn btn-gold" href="#quote" data-i18n="h_b1">Let's build something ↗</a><a
+              class="btn btn-light" href="#work" data-i18n="h_b2">Explore our work</a></div>
+          <div class="hero-note" data-i18n="h_note">WEB DESIGN · AUTOMATION · DIGITAL PLATFORMS</div>
+        </div>
+        <div class="hero-art hero-art-image">
+          <!-- Replace assets/hero-image.jpg with your own image to change the homepage visual. -->
+          <img class="hero-image" src="" alt="MAREVA digital studio visual" onerror="this.hidden=true">
+          <div class="hero-image-fallback" aria-hidden="true">
+            <div class="orbit"><span class="sat"></span><span class="sat s2"></span><div class="orbit-core">M.</div></div>
+            <div class="float-card fc1"><b data-i18n="fc1">Web experiences</b><span data-i18n="fc1s">Designed around your customer</span></div>
+            <div class="float-card fc2"><b data-i18n="fc2">Connected systems</b><span data-i18n="fc2s">Less repetitive work</span></div>
+            <div class="float-card fc3" data-i18n="fc3">Built to grow</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+    <div class="trust">
+      <div class="wrap trust-inner"><span class="trust-item" data-i18n="tr1">WEBSITES</span><span class="trust-item"
+          data-i18n="tr2">AUTOMATION</span><span class="trust-item" data-i18n="tr3">CRM & PLATFORMS</span><span
+          class="trust-item" data-i18n="tr4">BRANDING</span><span class="trust-item" data-i18n="tr5">DESIGN</span></div>
+    </div>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="sv_k">What we do</div>
+            <h2 data-i18n="sv_h">Digital tools that move your business forward.</h2>
+          </div>
+          <p data-i18n="sv_p">From a first online presence to connected business operations, we design and build around
+            the way your business works.</p>
+        </div>
+        <div class="service-grid" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section class="industries" id="industries">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="ind_k">Who we work with</div>
+            <h2 data-i18n="ind_h">Built around your industry.</h2>
+          </div>
+          <p data-i18n="ind_p">Pick your sector to see what a tailored website or system could include.</p>
+        </div>
+        <div class="ind-tabs" id="indTabs" role="tablist"></div>
+        <div id="indPanel"></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="wk_k">Selected concepts</div>
+            <h2 data-i18n="wk_h">Ideas brought to the screen.</h2>
+          </div>
+          <p data-i18n="wk_p">A glimpse at the kinds of digital experiences we can create. These are illustrative
+            concept previews, not client case studies.</p>
+        </div>
+        <div class="filters" id="workFilters" role="group" aria-label="Filter portfolio"></div>
+        <div class="work-grid" id="workGrid"></div>
+        <p class="portfolio-note"><span data-i18n="wk_note">Want to see a concept for your industry?</span> <a
+            href="#contact"><b data-i18n="wk_link">Let's discuss your project →</b></a></p>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="wrap process-grid">
+        <div class="intro">
+          <div class="kicker" data-i18n="ap_k">Our approach</div>
+          <h2 data-i18n="ap_h">Clear thinking. Thoughtful building.</h2>
+          <p data-i18n="ap_p">No unnecessary complexity. We work with you to understand the challenge, agree on the
+            right solution and deliver something useful.</p><a class="btn btn-gold" href="#contact"
+            data-i18n="ap_b">Talk through an idea ↗</a>
+        </div>
+        <div class="steps" id="steps"></div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="pc_k">Pricing</div>
+            <h2 data-i18n="pc_h">The right scope for your next step.</h2>
+          </div>
+          <p data-i18n="pc_p">Every business is different. These starting points help frame the conversation; final
+            quotes depend on features, content and integrations.</p>
+        </div>
+        <div class="price-grid" id="priceGrid"></div>
+        <p class="price-note"><span data-i18n="pc_note">Need design-only work, maintenance or a small automation? We can
+            scope individual services too.</span> <a href="#finder" style="color:var(--gold2);font-weight:700"
+            data-i18n="pc_quiz">Not sure which one? Take the quick quiz →</a></p>
+      </div>
+    </section>
+
+    <section class="finder" id="finder">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="fd_k">Not sure where to start?</div>
+            <h2 data-i18n="fd_h">Find the right package in 30 seconds.</h2>
+          </div>
+          <p data-i18n="fd_p">Answer four quick questions and we'll recommend a starting point.</p>
+        </div>
+        <div class="fd-box" id="finderBox" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="quote" id="quote">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="qt_k">Quote calculator</div>
+            <h2 data-i18n="qt_h">Get an instant estimate.</h2>
+          </div>
+          <p data-i18n="qt_p">Answer a few questions and see an indicative range. We confirm the final quote after a
+            short conversation.</p>
+        </div>
+        <div class="wizard">
+          <div class="wiz-main" id="wizMain"></div>
+          <aside class="estimate" id="estimate" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-panel reveal" id="aboutFlipCard" tabindex="0" role="group"
+          aria-label="About Mareva. Hover or focus to reveal the image.">
+          <div class="about-flip-inner" id="aboutFlipInner">
+            <div class="about-panel-face about-panel-front" id="aboutPanelFront">
+              <div class="kicker" data-i18n="ab_k1">A little about Mareva</div>
+              <h3 data-i18n="ab_h3">Technology should make business feel simpler.</h3>
+              <p data-i18n="ab_p1">We combine design and practical technology to create digital experiences that feel clear,
+                useful and ready to grow.</p>
+            </div>
+            <div class="about-panel-face about-panel-back" id="aboutPanelBack" aria-hidden="true">
+              <img src="https://asset.gecdesigns.com/img/visiting-card-templates/minimalistic-geometric-business-card-template-1680969334924-cover.webp"
+                alt="Minimal geometric business card design" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker" data-i18n="ab_k2">About us</div>
+          <h2 data-i18n="ab_h2">More than a website. A better way to work.</h2>
+          <p data-i18n="ab_p2">MAREVA is a digital studio for businesses that want to build a stronger online presence
+            and make better use of technology. We bring websites, design, automation, CRM and digital platforms together
+            under one roof.</p>
+          <p data-i18n="ab_p3">Whether you're starting from scratch or improving the systems you already use, we focus
+            on solutions that fit your goals—not technology for its own sake.</p>
+          <p data-i18n="ab_p4">Our work starts with listening: understanding how your team operates, where customers
+            need a clearer experience and which small improvements can make a meaningful difference. From the first
+            conversation to launch, we keep the process collaborative, transparent and focused on outcomes.</p>
+          <p data-i18n="ab_p5">We believe good digital work should feel considered, dependable and easy to use.
+            The result is not just a polished online presence, but a practical foundation your business can build on.</p>
+          <div class="values"><span class="value" data-i18n="ab_v1">Purposeful design</span><span class="value"
+              data-i18n="ab_v2">Practical technology</span><span class="value" data-i18n="ab_v3">Built to evolve</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="fq_k">Good to know</div>
+            <h2 data-i18n="fq_h">Frequently asked questions.</h2>
+          </div>
+          <p data-i18n="fq_p">A few quick answers to help you understand how we work.</p>
+        </div>
+        <div class="faq-search"><input id="faqSearch" type="search" data-i18n-ph="fq_search"
+            placeholder="Search questions…" aria-label="Search questions"></div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <div class="kicker" data-i18n="ct_k">Contact us</div>
+          <h2 data-i18n="ct_h">Let's talk about what you're building.</h2>
+          <p data-i18n="ct_p">Share a little about your business and what you'd like to improve. We'll take it from
+            there.</p>
+          <div class="contact-detail"><span data-i18n-html="ct_detail">MAREVA · DIGITAL STUDIO<br>Based in Albania ·
+              Working with businesses everywhere<br>English & Albanian</span>
+            <div class="direct" id="direct"></div>
+          </div>
+        </div>
+        <div>
+          <div class="tabs" role="tablist"><button type="button" class="filter active" data-tab="msg"
+              data-i18n="tab_msg">Send a message</button><button type="button" class="filter" data-tab="book"
+              data-i18n="tab_book">Book a free call</button></div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field"><label for="name" data-i18n="l_name">Your name</label><input id="name" name="name"
+                data-i18n-ph="ph_name" placeholder="Name" autocomplete="name" required></div>
+            <div class="field"><label for="email" data-i18n="l_email">Email address</label><input id="email"
+                name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
+            <div class="field"><label for="phone" data-i18n="l_phone">Phone (optional)</label><input id="phone"
+                name="phone" type="tel" placeholder="+355 …" autocomplete="tel"></div>
+            <div class="field"><label for="business" data-i18n="l_biz">Business name (optional)</label><input
+                id="business" name="business" autocomplete="organization"></div>
+            <div class="field full"><label for="service" data-i18n="l_service">What are you interested
+                in?</label><select id="service" name="service" class="sel-service"></select></div>
+            <div class="field full"><label for="message" data-i18n="l_msg">Tell us about your project</label><textarea
+                id="message" name="message" data-i18n-ph="ph_msg" placeholder="What would you like to build or improve?"
+                required></textarea></div>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field full btn-row"><button class="btn btn-gold" type="submit" data-i18n="btn_email">Send by
+                email ↗</button><button class="btn btn-ghost" type="button" id="waSend" data-i18n="btn_wa" hidden>Send
+                on WhatsApp</button></div>
+            <p class="form-note" id="formNote"></p>
+          </form>
+          <form class="contact-form" id="bookForm" hidden novalidate>
+            <div class="field full"><span class="lbl" data-i18n="bk_day">Pick a day</span>
+              <div class="chips" id="dayChips"></div>
+            </div>
+            <div class="field full"><span class="lbl" data-i18n="bk_time">Pick a time (Albania time)</span>
+              <div class="chips" id="slotChips"></div>
+            </div>
+            <div class="field"><label for="bname" data-i18n="l_name">Your name</label><input id="bname" name="name"
+                autocomplete="name" required></div>
+            <div class="field"><label for="bemail" data-i18n="l_email">Email address</label><input id="bemail"
+                name="email" type="email" autocomplete="email" required></div>
+            <div class="field full"><label for="btopic" data-i18n="bk_topic">What do you want to discuss?</label><select
+                id="btopic" name="service" class="sel-service"></select></div>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field full btn-row"><button class="btn btn-gold" type="submit" data-i18n="bk_btn">Request this
+                slot ↗</button><button class="btn btn-ghost" type="button" id="waBook" data-i18n="btn_wa" hidden>Send on
+                WhatsApp</button></div>
+            <p class="form-note" data-i18n="bk_note">A short, free conversation. We confirm your slot by reply.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">M</span><span
+              style="color:white">MAREVA<small>DIGITAL STUDIO</small></span></a>
+          <p data-i18n="ft_p">Websites, automation, digital platforms and design for businesses ready to move forward.
+          </p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4 data-i18n="ft_c1">Explore</h4><a href="#about" data-i18n="nav_about">About us</a><a href="#work"
+              data-i18n="nav_work">Our work</a><a href="#services" data-i18n="nav_services">Services</a><a
+              href="#pricing" data-i18n="nav_pricing">Pricing</a>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="ft_c2">Services</h4><a href="#services" data-i18n="ft_web">Websites</a><a href="#services"
+              data-i18n="ft_auto">Automation</a><a href="#services" data-i18n="ft_crm">CRM & platforms</a><a
+              href="#services" data-i18n="ft_design">Design</a>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="ft_c3">Connect</h4><a href="#contact" data-i18n="nav_contact">Contact us</a><a href="#quote"
+              data-i18n="ft_start">Start a project</a><a class="wa-only wa-link" hidden target="_blank"
+              rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> MAREVA. <span data-i18n="ft_rights">All rights
+            reserved.</span></span><span data-i18n="ft_tag">Digital, made purposeful.</span></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details">
+    <div class="modal-box"><button class="modal-x" id="modalX" aria-label="Close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="fab wa-only wa-link" id="waFab" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg
+      class="wa-i">
+      <use href="#waI" />
+    </svg></a>
+  <div class="wa-pop" id="waPop" hidden><button class="wa-pop-x" id="waPopX" aria-label="Close">×</button><b
+      data-i18n="wa_pop_t">MAREVA Digital Studio</b>
+    <p data-i18n="wa_pop">Hi 👋 Not sure what you need? Ask us anything on WhatsApp.</p><a class="btn wa-link"
+      target="_blank" rel="noopener"><svg class="wa-i">
+        <use href="#waI" />
+      </svg><span data-i18n="wa_chat">Chat on WhatsApp</span></a>
+  </div>
+  <button class="totop" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

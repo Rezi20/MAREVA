@@ -1,0 +1,1 @@
+Put hero-image.jpg and portfolio project images here. Configure portfolio image paths in the PROJ array in script.js.
