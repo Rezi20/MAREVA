@@ -88,7 +88,8 @@
     .brand-logo {
       display: block;
       width: auto;
-      height: 54px;
+      height: clamp(38px, 5vw, 54px);
+      max-width: 42vw;
       object-fit: contain
     }
 
