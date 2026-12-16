@@ -6,6 +6,13 @@ const test = require("node:test");
 
 const root = path.join(__dirname, "..");
 
+test("root entry forwards visitors to the homepage", () => {
+  const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+
+  assert.match(html, /http-equiv="refresh" content="0; url=\.\/html\/index\.html"/);
+  assert.match(html, /href="\.\/html\/index\.html"/);
+});
+
 test("homepage loads its data before the interaction script", () => {
   const html = fs.readFileSync(path.join(root, "html", "index.html"), "utf8");
   const dataScript = html.indexOf('src="../js/site-data.js"');

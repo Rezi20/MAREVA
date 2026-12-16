@@ -33,7 +33,7 @@ Responsive, bilingual (English and Albanian) static website for MAREVA Digital S
 
 The `html/`, `js/`, `css/`, and `assets/` folders contain the site pages, application code, styles, and images. The `tests/` folder is for development checks. `package.json` and `package-lock.json` stay at the repository root so standard `npm` commands work.
 
-There is no build step or runtime dependency. Preview the site by opening `html/index.html` in a browser. For hosting, publish the whole repository and use `/html/index.html` as the entry URL so its sibling `js/`, `css/`, and `assets/` paths remain available; do not publish only the `html/` folder. If the domain root should open the site, configure it to redirect to `/html/`. Optional local project images can be placed in `assets/` and referenced from the project data.
+There is no build step or runtime dependency. Preview the site by opening `html/index.html` in a browser. For hosting, publish the whole repository; the root `index.html` forwards visitors to `html/index.html`, keeping its sibling `js/`, `css/`, and `assets/` paths available. Do not publish only the `html/` folder. Optional local project images can be placed in `assets/` and referenced from the project data.
 
 Install the development dependency once with `npm install`. Then run `npm run check` to check JavaScript syntax, CSS formatting, data/page wiring, footer destinations, and local HTML references. Use `npm run format:css` after editing CSS. These commands require Node.js 18 or newer.
 
