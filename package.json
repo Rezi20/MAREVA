@@ -1,0 +1,16 @@
+{
+  "name": "mareva-website",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check js/site-data.js && node --check js/script.js && node --check js/service-detail.js && node --check js/information-pages.js && npm test && npm run check:css",
+    "check:css": "prettier --check css/style.css",
+    "format:css": "prettier --write css/style.css",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

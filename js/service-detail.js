@@ -1,6 +1,7 @@
 (() => {
   'use strict';
 
+  // service.html reads the service key from its query string and renders this data.
   const services = {
     web: {
       title: ['Website development', 'Zhvillim faqesh web'],

@@ -8,8 +8,8 @@
   <meta name="description"
     content="Mareva creates thoughtful websites, digital platforms, CRM systems, automation and brand design for ambitious businesses.">
   <title>MAREVA — Digital, made purposeful.</title>
-  <link rel="icon" type="image/png" href="logoM.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="../assets/logoM.png">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="has-fab">
   <div class="digital-overlay" id="promoPopup" hidden>
@@ -44,7 +44,7 @@
   <div class="progress" id="progress"></div>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Mareva home"><img class="brand-logo" src="logoM.png" alt=""></a>
+      <a class="brand" href="#home" aria-label="Mareva home"><img class="brand-logo" src="../assets/logoM.png" alt=""></a>
       <nav class="links" id="mainNav" aria-label="Main navigation">
         <a href="#services" data-i18n="nav_services">Services</a><a href="#industries"
           data-i18n="nav_industries">Industries</a><a href="#work" data-i18n="nav_work">Our work</a><a href="#pricing"
@@ -75,7 +75,7 @@
         </div>
         <div class="hero-art hero-art-image">
           <!-- Replace homepage photo.png to change the homepage visual. -->
-          <img class="hero-image" src="homepage photo.png" alt="Website and mobile designs with an enquiry automation workflow">
+          <img class="hero-image" src="../assets/homepage photo.png" alt="Website and mobile designs with an enquiry automation workflow">
         </div>
       </div>
     </section>
@@ -157,6 +157,7 @@
             quotes depend on features, content and integrations.</p>
         </div>
         <div class="price-grid" id="priceGrid"></div>
+        <div class="price-comparison-link"><a class="btn btn-ghost" href="pricing-compare.html" data-i18n="pc_compare">Compare plans in detail ↗</a></div>
         <p class="price-note"><span data-i18n="pc_note">Need design-only work, maintenance or a small automation? We can
             scope individual services too.</span> <a href="#finder" style="color:var(--gold2);font-weight:700"
             data-i18n="pc_quiz">Not sure which one? Take the quick quiz →</a></p>
@@ -205,7 +206,7 @@
                 useful and ready to grow.</p>
             </div>
             <div class="about-panel-face about-panel-back" id="aboutPanelBack" aria-hidden="true">
-              <img src="business card.png" alt="MAREVA navy-and-gold business card mockup" loading="lazy" decoding="async">
+              <img src="../assets/business card.png" alt="MAREVA navy-and-gold business card mockup" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -225,6 +226,7 @@
           <div class="values"><span class="value" data-i18n="ab_v1">Purposeful design</span><span class="value"
               data-i18n="ab_v2">Practical technology</span><span class="value" data-i18n="ab_v3">Built to evolve</span>
           </div>
+          <a class="btn btn-gold about-more-link" href="about.html" data-i18n="ab_learn">Discover more about MAREVA ↗</a>
         </div>
       </div>
     </section>
@@ -312,9 +314,18 @@
         </div>
         <div class="footer-cols">
           <div class="footer-col">
-            <h4 data-i18n="ft_c1">Explore</h4><a href="#about" data-i18n="nav_about">About us</a><a href="#work"
-              data-i18n="nav_work">Our work</a><a href="#services" data-i18n="nav_services">Services</a><a
-              href="#pricing" data-i18n="nav_pricing">Pricing</a>
+            <h4 data-i18n="ft_c1">Explore</h4><a href="#services" data-i18n="nav_services">Services</a><a
+              href="#industries" data-i18n="nav_industries">Industries</a><a href="#work" data-i18n="nav_work">Our work</a><a
+              href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#about" data-i18n="nav_about">About us</a><a
+              href="#contact" data-i18n="nav_contact">Contact us</a>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="ft_c4">Quick links</h4><a href="about.html" data-i18n="ft_about_more">About MAREVA in detail</a><a
+              href="pricing-compare.html" data-i18n="ft_plans_more">Compare plans</a><a
+              href="work-detail.html?project=hospitality" data-i18n="ft_project_hospitality">Hospitality concept</a><a
+              href="work-detail.html?project=appointments" data-i18n="ft_project_appointments">Appointment platform</a><a
+              href="work-detail.html?project=restaurant" data-i18n="ft_project_restaurant">Restaurant concept</a><a
+              href="work-detail.html?project=brand-identity" data-i18n="ft_project_brand">Brand identity concept</a>
           </div>
           <div class="footer-col">
             <h4 data-i18n="ft_c2">Services</h4><a href="service.html?service=web" data-i18n="ft_web">Website development</a><a
@@ -325,8 +336,7 @@
               href="service.html?service=support" data-i18n="ft_support">Ongoing support</a>
           </div>
           <div class="footer-col">
-            <h4 data-i18n="ft_c3">Connect</h4><a href="#contact" data-i18n="nav_contact">Contact us</a><a href="#quote"
-              data-i18n="ft_start">Start a project</a><a class="wa-only wa-link" hidden target="_blank"
+            <h4 data-i18n="ft_c3">Connect</h4><a href="#quote" data-i18n="ft_start">Start a project</a><a class="wa-only wa-link" hidden target="_blank"
               rel="noopener">WhatsApp</a><a href="https://www.instagram.com/marevadigitals/" target="_blank"
               rel="noopener noreferrer" data-i18n="ft_instagram">Instagram</a>
           </div>
@@ -364,7 +374,8 @@
   </div>
   <button class="totop" id="toTop" aria-label="Back to top">↑</button>
 
-  <script src="script.js" defer></script>
+  <script src="../js/site-data.js" defer></script>
+  <script src="../js/script.js" defer></script>
 </body>
 
 </html>
