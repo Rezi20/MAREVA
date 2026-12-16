@@ -69,7 +69,7 @@
   }
   function openService(id) {
     const s = SVC.find(x => x.id === id); if (!s) return;
-    openModal(`<div class="kicker">${tx('svc_k')}</div><h3>${L(s.t)}</h3><p>${L(s.d)}</p><h4>${tx('incl')}</h4><ul class="ind-list">${L(s.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><a class="btn btn-ghost" href="service.html?service=${encodeURIComponent(s.id)}">${tx('svc_info')}</a></div>`);
+    openModal(`<div class="kicker">${tx('svc_k')}</div><h3>${L(s.t)}</h3><p>${L(s.d)}</p><h4>${tx('incl')}</h4><ul class="ind-list">${L(s.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><a class="btn btn-ghost" href="html/service.html?service=${encodeURIComponent(s.id)}">${tx('svc_info')}</a></div>`);
   }
   $('#serviceGrid').addEventListener('click', e => { const c = e.target.closest('[data-svc]'); if (c) openService(c.dataset.svc) });
   $('#serviceGrid').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { const c = e.target.closest('[data-svc]'); if (c) { e.preventDefault(); openService(c.dataset.svc) } } });
@@ -103,7 +103,7 @@
   $('#workFilters').addEventListener('click', e => { const b = e.target.closest('[data-filter]'); if (b) { workF = b.dataset.filter; renderProjects() } });
   function openProject(i) {
     const p = PROJ[i];
-    openModal(`${p.image ? `<img class="project-modal-image" src="${p.image}" alt="${L(p.t)}">` : ''}<div class="kicker">${tx('proj_k')}</div><h3>${L(p.t)}</h3><p>${L(p.d)}</p><h4>${tx('feat')}</h4><ul class="ind-list">${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><button class="btn btn-gold" data-cta="proj:${i}">${tx('proj_cta')}</button><a class="btn btn-ghost" href="work-detail.html?project=${encodeURIComponent(p.id)}">${tx('proj_learn')} ↗</a></div>`);
+    openModal(`${p.image ? `<img class="project-modal-image" src="${p.image}" alt="${L(p.t)}">` : ''}<div class="kicker">${tx('proj_k')}</div><h3>${L(p.t)}</h3><p>${L(p.d)}</p><h4>${tx('feat')}</h4><ul class="ind-list">${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><div class="actions"><button class="btn btn-gold" data-cta="proj:${i}">${tx('proj_cta')}</button><a class="btn btn-ghost" href="html/work-detail.html?project=${encodeURIComponent(p.id)}">${tx('proj_learn')}</a></div>`);
   }
   $('#workGrid').addEventListener('click', e => { const c = e.target.closest('[data-proj]'); if (c) openProject(+c.dataset.proj) });
   $('#workGrid').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { const c = e.target.closest('[data-proj]'); if (c) { e.preventDefault(); openProject(+c.dataset.proj) } } });
@@ -124,7 +124,7 @@
 
   /* ============ pricing packages ============ */
   function renderPricing() {
-    $('#priceGrid').innerHTML = PKG.map(p => `<article class="price-card ${p.feat ? 'featured' : ''}"><div class="price-label">${L(p.l)}</div><h3>${p.id}</h3><p>${L(p.d)}</p><ul>${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><a class="btn ${p.feat ? 'btn-gold' : ''}" href="#quote" data-plan="${p.id}">${tx('pc_btn')} ${p.id} ↗</a></article>`).join('');
+    $('#priceGrid').innerHTML = PKG.map(p => `<article class="price-card ${p.feat ? 'featured' : ''}"><div class="price-label">${L(p.l)}</div><h3>${p.id}</h3><p>${L(p.d)}</p><ul>${L(p.f).map(x => `<li>${x}</li>`).join('')}</ul><a class="btn ${p.feat ? 'btn-gold' : ''}" href="#quote" data-plan="${p.id}">${tx('pc_btn')} ${p.id}</a></article>`).join('');
   }
   $('#priceGrid').addEventListener('click', e => { const a = e.target.closest('[data-plan]'); if (!a) return; e.preventDefault(); const p = PKG.find(p => p.id === a.dataset.plan); presetQuote(p.p, p.id) });
 

@@ -6,18 +6,12 @@ const test = require("node:test");
 
 const root = path.join(__dirname, "..");
 
-test("root entry forwards visitors to the homepage", () => {
+test("the homepage is the root index and loads data before its interaction script", () => {
   const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  const dataScript = html.indexOf('src="js/site-data.js"');
+  const appScript = html.indexOf('src="js/script.js"');
 
-  assert.match(html, /http-equiv="refresh" content="0; url=\.\/html\/index\.html"/);
-  assert.match(html, /href="\.\/html\/index\.html"/);
-});
-
-test("homepage loads its data before the interaction script", () => {
-  const html = fs.readFileSync(path.join(root, "html", "index.html"), "utf8");
-  const dataScript = html.indexOf('src="../js/site-data.js"');
-  const appScript = html.indexOf('src="../js/script.js"');
-
+  assert.equal(fs.existsSync(path.join(root, "html", "index.html")), false);
   assert.notEqual(dataScript, -1);
   assert.notEqual(appScript, -1);
   assert.ok(dataScript < appScript);
@@ -33,6 +27,24 @@ test("site data exposes the expected bilingual content collections", () => {
   assert.ok(data);
   assert.equal(data.T.title[0], "MAREVA — Digital, made purposeful.");
   assert.equal(data.T.title[1], "MAREVA — Dixhital, me qëllim.");
+  assert.equal(data.T.btn_email[0], "Send");
+  assert.equal(data.T.btn_email[1], "Dërgo");
+  assert.equal(data.T.bk_btn[0], "Book this slot");
+  assert.equal(data.T.bk_btn[1], "Rezervo këtë orar");
+  for (const key of [
+    "nav_cta",
+    "h_b1",
+    "ind_cta",
+    "proj_cta",
+    "ap_b",
+    "pc_compare",
+    "ab_learn",
+    "cta_b",
+    "btn_email",
+    "bk_btn",
+  ]) {
+    assert.ok(data.T[key].every((label) => !label.includes("↗")), `${key} has no arrow`);
+  }
   assert.ok(data.SVC.length > 0);
   assert.ok(data.PROJ.length > 0);
   assert.ok(data.FAQ.length > 0);
@@ -83,7 +95,7 @@ test("new information pages load the shared renderer after their site data", () 
 
 test("every page footer separates menu and quick links without duplicate destinations", () => {
   const pages = [
-    "html/index.html",
+    "index.html",
     "html/service.html",
     "html/about.html",
     "html/work-detail.html",
@@ -106,6 +118,8 @@ test("every page footer separates menu and quick links without duplicate destina
     const quickHrefs = [...quickColumn.matchAll(/href="([^"]+)"/g)].map(
       (match) => match[1],
     );
+    const expectedQuickLinks =
+      file === "index.html" ? quickLinks.map((href) => `html/${href}`) : quickLinks;
     const allHrefs = [...footer.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(
       (match) => match[1],
     );
@@ -113,17 +127,23 @@ test("every page footer separates menu and quick links without duplicate destina
     assert.equal(columns.length, 4, `${file} should have four footer columns`);
     assert.ok(columns[0][1].includes("Our work"));
     assert.doesNotMatch(columns[0][1], /about\.html|pricing-compare\.html|work-detail\.html/);
-    assert.deepEqual(quickHrefs, quickLinks);
+    assert.deepEqual(quickHrefs, expectedQuickLinks);
     assert.equal(new Set(allHrefs).size, allHrefs.length, `${file} has duplicate footer links`);
   }
 });
 
 test("all HTML pages reference existing local files and fragment targets", () => {
   const htmlRoot = path.join(root, "html");
-  const pages = fs.readdirSync(htmlRoot).filter((file) => file.endsWith(".html"));
+  const pages = [
+    "index.html",
+    ...fs
+      .readdirSync(htmlRoot)
+      .filter((file) => file.endsWith(".html"))
+      .map((file) => path.join("html", file)),
+  ];
   assert.equal(pages.length, 5);
   const pageContents = new Map(
-    pages.map((file) => [file, fs.readFileSync(path.join(htmlRoot, file), "utf8")]),
+    pages.map((file) => [file, fs.readFileSync(path.join(root, file), "utf8")]),
   );
   const pageIds = new Map(
     [...pageContents].map(([file, html]) => [
@@ -138,7 +158,8 @@ test("all HTML pages reference existing local files and fragment targets", () =>
 
       const [pathAndQuery, fragment] = rawUrl.split("#", 2);
       const localPath = pathAndQuery.split("?", 1)[0];
-      const target = path.resolve(htmlRoot, localPath || file);
+      const source = path.join(root, file);
+      const target = path.resolve(path.dirname(source), localPath || path.basename(file));
       const relativeTarget = path.relative(root, target);
 
       assert.ok(
@@ -150,7 +171,7 @@ test("all HTML pages reference existing local files and fragment targets", () =>
       assert.ok(fs.existsSync(target), `${file} references a missing local file: ${rawUrl}`);
 
       if (fragment) {
-        const targetFile = path.basename(target);
+        const targetFile = path.relative(root, target);
         assert.ok(
           pageIds.get(targetFile)?.has(decodeURIComponent(fragment)),
           `${file} links to a missing fragment: ${rawUrl}`,

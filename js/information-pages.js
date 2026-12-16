@@ -32,7 +32,7 @@
       howHeading: ['A clear, collaborative process', 'Proces i qartë dhe bashkëpunues'],
       howFirst: ['We begin by listening and understanding your goals, current processes and the experience you want customers to have. Together, we define priorities and agree on a realistic scope before work begins.', 'Nisim duke dëgjuar dhe kuptuar qëllimet, proceset aktuale dhe përvojën që dëshiron t’u ofrosh klientëve. Së bashku përcaktojmë prioritetet dhe biem dakord për shtrirjen e projektit para se të fillojë puna.'],
       howSecond: ['During design and development, we share progress and use your feedback to refine the result. Before launch, we test the agreed scope and explain how to use the finished solution; support can continue as your needs evolve.', 'Gjatë dizajnit dhe zhvillimit ndajmë ecurinë dhe përdorim komentet e tua për ta përmirësuar rezultatin. Para publikimit testojmë shtrirjen e dakordësuar dhe shpjegojmë si përdoret zgjidhja; mbështetja mund të vazhdojë ndërsa nevojat ndryshojnë.'],
-      cta: ['Have a project in mind? Let’s talk. ↗', 'Ke një projekt në mendje? Të flasim. ↗'],
+      cta: ['Have a project in mind? Let’s talk. ', 'Ke një projekt në mendje? Të flasim. ↗'],
       contact: ['Contact us', 'Na kontakto']
     },
     work: {
@@ -46,7 +46,7 @@
       priorities: ['Design priorities', 'Prioritetet e dizajnit'],
       approach: ['How we would shape it', 'Si do ta formësonim'],
       includes: ['What the concept explores', 'Çfarë eksploron koncepti'],
-      visit: ['Visit this project ↗', 'Vizito këtë projekt ↗'],
+      visit: ['Visit this project', 'Vizito këtë projekt'],
       more: ['Explore other concepts', 'Shiko koncepte të tjera']
     },
     pricing: {
@@ -55,11 +55,11 @@
       lead: ['Compare the focus and included starting scope of each plan. We confirm the final scope and quote after learning about your needs.', 'Krahaso fokusin dhe shtrirjen fillestare të secilës paketë. Shtrirjen dhe ofertën përfundimtare i konfirmojmë pasi të kuptojmë nevojat e tua.'],
       fit: ['A good fit if…', 'E përshtatshme nëse…'],
       includes: ['Starting scope', 'Shtrirja fillestare'],
-      choose: ['Choose this starting point ↗', 'Zgjidh këtë pikënisje ↗'],
+      choose: ['Choose this starting point', 'Zgjidh këtë pikënisje'],
       note: ['These are flexible starting plans, not fixed-price or one-size-fits-all packages. Features, content, integrations and project goals can change the final scope.', 'Këto janë pika nisjeje fleksibël, jo paketa me çmim fiks apo zgjidhje të njëjta për të gjithë. Funksionalitetet, përmbajtja, integrimet dhe qëllimet mund të ndryshojnë shtrirjen përfundimtare.'],
       help: ['Still unsure?', 'Ende nuk je i sigurt?'],
       helpLead: ['Tell us what you want to improve. We can recommend a practical scope together.', 'Na trego çfarë dëshiron të përmirësosh. Së bashku mund të rekomandojmë shtrirjen e duhur.'],
-      contact: ['Talk through your project ↗', 'Diskuto projektin tënd ↗'],
+      contact: ['Talk through your project', 'Diskuto projektin tënd'],
       detailTitle: ['How the plans differ in practice', 'Si ndryshojnë paketat në praktikë'],
       detailHeading: ['Three clear starting points.', 'Tri pika nisjeje të qarta.'],
       detailLead: ['The plans reflect three different starting needs: a stronger online presence, better-connected day-to-day operations, or a digital product shaped around a specific process.', 'Paketat pasqyrojnë tri nevoja të ndryshme fillestare: prani më të fortë online, operacione të përditshme më të lidhura, ose produkt dixhital të ndërtuar sipas një procesi të caktuar.'],
@@ -80,7 +80,7 @@
     Platform: ['Platform is for a tailored web application or digital product where users, permissions and workflows need to fit a particular operation. The first step is to define the essential user journeys and build only what supports them.', 'Platform është për aplikacion web ose produkt dixhital të përshtatur, ku përdoruesit, lejet dhe proceset duhet t’i përshtaten një operacioni të caktuar. Hapi i parë është përcaktimi i rrugëve kryesore të përdoruesve dhe ndërtimi i asaj që i mbështet.']
   };
 
-  const linkToContact = 'index.html#contact';
+  const linkToContact = '../index.html#contact';
 
   function hero(eyebrow, title, lead, actions = '') {
     return `<section class="marketing-hero"><div class="wrap marketing-hero-inner"><div class="kicker">${escapeHtml(localize(eyebrow))}</div><h1>${escapeHtml(localize(title))}</h1><p>${escapeHtml(localize(lead))}</p>${actions ? `<div class="actions">${actions}</div>` : ''}<span class="marketing-hero-orbit" aria-hidden="true"></span></div></section>`;
@@ -88,13 +88,13 @@
 
   function renderAbout(root) {
     const page = copy.about;
-    root.innerHTML = `${hero(page.eyebrow, page.title, page.lead, `<a class="btn btn-gold" href="${linkToContact}">${escapeHtml(localize(page.contact))} ↗</a>`)}
+    root.innerHTML = `${hero(page.eyebrow, page.title, page.lead, `<a class="btn btn-gold" href="${linkToContact}">${escapeHtml(localize(page.contact))}</a>`)}
       <section class="marketing-section"><div class="wrap about-prose">
         <div class="about-prose-block"><div class="kicker">${escapeHtml(localize(page.who))}</div><h2>${escapeHtml(localize(T.ab_h2))}</h2><p>${escapeHtml(localize(T.ab_p2))}</p><p>${escapeHtml(localize(T.ab_p3))}</p></div>
         <div class="about-prose-block"><div class="kicker">${escapeHtml(localize(page.what))}</div><h2>${escapeHtml(localize(T.sv_h))}</h2><p>${escapeHtml(localize(page.whatFirst))}</p><p>${escapeHtml(localize(page.whatSecond))}</p></div>
         <div class="about-prose-block"><div class="kicker">${escapeHtml(localize(page.how))}</div><h2>${escapeHtml(localize(page.howHeading))}</h2><p>${escapeHtml(localize(page.howFirst))}</p><p>${escapeHtml(localize(page.howSecond))}</p></div>
       </div></section>
-      <section class="marketing-cta"><div class="wrap"><h2>${escapeHtml(localize(page.cta))}</h2><a class="btn btn-gold" href="${linkToContact}">${escapeHtml(localize(page.contact))} ↗</a></div></section>`;
+      <section class="marketing-cta"><div class="wrap"><h2>${escapeHtml(localize(page.cta))}</h2><a class="btn btn-gold" href="${linkToContact}">${escapeHtml(localize(page.contact))}</a></div></section>`;
   }
 
   function renderWork(root) {
@@ -103,7 +103,7 @@
     const project = PROJ.find(item => item.id === id);
     if (!project) {
       const page = copy.work;
-      root.innerHTML = `<section class="service-detail"><div class="wrap"><div class="kicker">${escapeHtml(localize(page.work))}</div><h1>${escapeHtml(language === 'sq' ? 'Nuk u gjet ky koncept.' : 'That concept could not be found.')}</h1><p class="service-detail-lead">${escapeHtml(language === 'sq' ? 'Zgjidh një koncept nga portofoli për të parë hollësitë.' : 'Choose a concept from the portfolio to view its details.')}</p><a class="btn btn-gold" href="index.html#work">${escapeHtml(localize(page.more))} ↗</a></div></section>`;
+      root.innerHTML = `<section class="service-detail"><div class="wrap"><div class="kicker">${escapeHtml(localize(page.work))}</div><h1>${escapeHtml(language === 'sq' ? 'Nuk u gjet ky koncept.' : 'That concept could not be found.')}</h1><p class="service-detail-lead">${escapeHtml(language === 'sq' ? 'Zgjidh një koncept nga portofoli për të parë hollësitë.' : 'Choose a concept from the portfolio to view its details.')}</p><a class="btn btn-gold" href="../index.html#work">${escapeHtml(localize(page.more))}</a></div></section>`;
       return;
     }
 
@@ -111,13 +111,13 @@
     const image = project.image
       ? `<img src="${escapeHtml(project.image)}" alt="${escapeHtml(localize(copy.work.imageAlt))} ${escapeHtml(title)}" loading="eager">`
       : `<div class="work-detail-placeholder"><span>${escapeHtml(localize(project.tag))}</span><strong>${escapeHtml(localize(project.m))}</strong><small>${escapeHtml(localize(copy.work.visual))}</small></div>`;
-    const projectContact = `index.html?project=${encodeURIComponent(project.id)}#contact`;
+    const projectContact = `../index.html?project=${encodeURIComponent(project.id)}#contact`;
     const discussLabel = escapeHtml(localize(T.proj_cta));
-    root.innerHTML = `${hero(copy.work.eyebrow, project.t, project.d, `<a class="btn btn-gold" href="${projectContact}">${discussLabel}</a><a class="btn btn-light" href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(copy.work.visit))}</a><a class="btn btn-light" href="index.html#work">${escapeHtml(localize(copy.work.back))}</a>`)}
+    root.innerHTML = `${hero(copy.work.eyebrow, project.t, project.d, `<a class="btn btn-gold" href="${projectContact}">${discussLabel}</a><a class="btn btn-light" href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(copy.work.visit))}</a><a class="btn btn-light" href="../index.html#work">${escapeHtml(localize(copy.work.back))}</a>`)}
       <section class="marketing-section"><div class="wrap work-detail-grid"><div class="work-detail-visual">${image}</div><div class="work-detail-copy"><div class="kicker">${escapeHtml(localize(copy.work.thinking))}</div><h2>${escapeHtml(title)}</h2><p>${escapeHtml(localize(project.approach))}</p><div class="work-detail-narrative"><div><h3>${escapeHtml(localize(copy.work.experience))}</h3><p>${escapeHtml(localize(project.journey))}</p></div><div><h3>${escapeHtml(localize(copy.work.priorities))}</h3><p>${escapeHtml(localize(project.priorities))}</p></div></div></div></div></section>
       <section class="marketing-section marketing-section-tint"><div class="wrap"><div class="section-head"><div><div class="kicker">${escapeHtml(localize(copy.work.includes))}</div><h2>${escapeHtml(title)}</h2></div><p>${escapeHtml(localize(copy.work.approach))}</p></div>
         <h3 class="work-detail-subtitle">${escapeHtml(localize(project.s))}</h3><ul class="marketing-feature-list">${localize(project.f).map(feature => `<li>${escapeHtml(feature)}</li>`).join('')}</ul>
-        <div class="marketing-bottom-actions"><a class="btn btn-gold" href="${projectContact}">${discussLabel}</a><a class="btn btn-ghost" href="index.html#work">${escapeHtml(localize(copy.work.more))} ↗</a></div>
+        <div class="marketing-bottom-actions"><a class="btn btn-gold" href="${projectContact}">${discussLabel}</a><a class="btn btn-ghost" href="../index.html#work">${escapeHtml(localize(copy.work.more))}</a></div>
       </div></section>`;
     document.title = `${title} — MAREVA`;
     const description = $('meta[name="description"]');
@@ -127,7 +127,7 @@
   function renderPricing(root) {
     const page = copy.pricing;
     root.innerHTML = `${hero(page.eyebrow, page.title, page.lead)}
-      <section class="marketing-section"><div class="wrap"><div class="marketing-plan-grid">${PKG.map(plan => `<article class="marketing-plan-card ${plan.feat ? 'featured' : ''}"><div class="price-label">${escapeHtml(localize(plan.l))}</div><h2>${escapeHtml(plan.id)}</h2><p class="marketing-plan-description">${escapeHtml(localize(plan.d))}</p><h3>${escapeHtml(localize(page.includes))}</h3><ul>${localize(plan.f).map(feature => `<li>${escapeHtml(feature)}</li>`).join('')}</ul><div class="marketing-plan-fit"><b>${escapeHtml(localize(page.fit))}</b><p>${escapeHtml(localize(planFit[plan.id]))}</p></div><a class="btn ${plan.feat ? 'btn-gold' : 'btn-ghost'}" href="index.html?plan=${encodeURIComponent(plan.id)}#quote">${escapeHtml(localize(page.choose))}</a></article>`).join('')}</div>
+      <section class="marketing-section"><div class="wrap"><div class="marketing-plan-grid">${PKG.map(plan => `<article class="marketing-plan-card ${plan.feat ? 'featured' : ''}"><div class="price-label">${escapeHtml(localize(plan.l))}</div><h2>${escapeHtml(plan.id)}</h2><p class="marketing-plan-description">${escapeHtml(localize(plan.d))}</p><h3>${escapeHtml(localize(page.includes))}</h3><ul>${localize(plan.f).map(feature => `<li>${escapeHtml(feature)}</li>`).join('')}</ul><div class="marketing-plan-fit"><b>${escapeHtml(localize(page.fit))}</b><p>${escapeHtml(localize(planFit[plan.id]))}</p></div><a class="btn ${plan.feat ? 'btn-gold' : 'btn-ghost'}" href="../index.html?plan=${encodeURIComponent(plan.id)}#quote">${escapeHtml(localize(page.choose))}</a></article>`).join('')}</div>
         <p class="concept-disclaimer marketing-plan-note">${escapeHtml(localize(page.note))}</p>
       </div></section>
       <section class="marketing-section marketing-section-tint"><div class="wrap pricing-detail-copy">

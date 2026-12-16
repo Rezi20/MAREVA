@@ -6,7 +6,7 @@ Responsive, bilingual (English and Albanian) static website for MAREVA Digital S
 
 ### Pages
 
-- `html/index.html` — homepage sections for services, industries, work concepts, pricing, quote calculator, FAQ and contact.
+- `index.html` — homepage sections for services, industries, work concepts, pricing, quote calculator, FAQ and contact.
 - `html/service.html` — service-detail page shell; `?service=` selects the service.
 - `html/about.html` — expanded bilingual overview of MAREVA's services and process.
 - `html/pricing-compare.html` — bilingual comparison of the Launch, Connect and Platform plans.
@@ -33,7 +33,7 @@ Responsive, bilingual (English and Albanian) static website for MAREVA Digital S
 
 The `html/`, `js/`, `css/`, and `assets/` folders contain the site pages, application code, styles, and images. The `tests/` folder is for development checks. `package.json` and `package-lock.json` stay at the repository root so standard `npm` commands work.
 
-There is no build step or runtime dependency. Preview the site by opening `html/index.html` in a browser. For hosting, publish the whole repository; the root `index.html` forwards visitors to `html/index.html`, keeping its sibling `js/`, `css/`, and `assets/` paths available. Do not publish only the `html/` folder. Optional local project images can be placed in `assets/` and referenced from the project data.
+There is no build step or runtime dependency. Preview the site by opening the root `index.html` in a browser. For hosting, publish the whole repository; the root homepage uses the sibling `js/`, `css/`, and `assets/` folders, while the other pages remain in `html/`. Do not publish only the `html/` folder. Optional local project images can be placed in `assets/` and referenced from the project data.
 
 Install the development dependency once with `npm install`. Then run `npm run check` to check JavaScript syntax, CSS formatting, data/page wiring, footer destinations, and local HTML references. Use `npm run format:css` after editing CSS. These commands require Node.js 18 or newer.
 
@@ -53,7 +53,7 @@ The work section presents illustrative concepts, not client case studies. Replac
 
 ## Images
 
-The homepage image paths are set in `html/index.html`. The current hero image is `assets/homepage photo.png`; the About card uses `assets/business card.png`. Update the image `src` values there if you move or rename either file.
+The homepage image paths are set in `index.html`. The current hero image is `assets/homepage photo.png`; the About card uses `assets/business card.png`. Update the image `src` values there if you move or rename either file.
 
 Portfolio concepts are defined in the `PROJ` array in `js/site-data.js`. Set a project's `image` to a page-relative local path such as `../assets/my-project.jpg` to show a project image. Keep image files in the `assets/` folder.
 

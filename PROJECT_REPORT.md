@@ -4,7 +4,7 @@
 
 MAREVA is a static, bilingual website. Runtime page files are grouped by type: HTML in `html/`, JavaScript in `js/`, styles in `css/`, and images in `assets/`. Tests remain under `tests/`. `package.json` and `package-lock.json` stay at the repository root because npm expects the package manifest there; no standalone application JSON data files currently need a `json/` folder.
 
-The site has no build step or runtime package dependency. The hosting root must serve `html/index.html` (or serve the site beneath `/html/`) while keeping the sibling `js/`, `css/`, and `assets/` directories publicly accessible.
+The site has no build step or runtime package dependency. The root `index.html` is the homepage for GitHub Pages; the remaining page files are in `html/`, and the root page loads the `js/`, `css/`, and `assets/` folders.
 
 ## File-by-file inventory
 
@@ -13,7 +13,7 @@ The site has no build step or runtime package dependency. The hosting root must 
 | `.gitignore` | Excludes the installed `node_modules/` dependency directory from version control. |
 | `README.md` | Folder map, preview and hosting notes, setup and test instructions, image guidance, configuration, and publishing checklist. |
 | `PROJECT_REPORT.md` | This audit report and file inventory. |
-| `html/index.html` | Homepage sections for services, industries, concepts, pricing, quote calculator, FAQ, and contact. Loads shared data before homepage interactions. |
+| `index.html` | Homepage sections for services, industries, concepts, pricing, quote calculator, FAQ, and contact. Loads shared data before homepage interactions. |
 | `html/service.html` | Service-detail shell; `?service=` selects a service rendered by `js/service-detail.js`. |
 | `html/about.html` | Shell for the detailed About page, rendered by `js/information-pages.js`. |
 | `html/pricing-compare.html` | Shell for plan comparison, rendered by `js/information-pages.js`. |

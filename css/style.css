@@ -3222,6 +3222,20 @@ footer {
   margin-top: 30px;
 }
 
+.price-comparison-link .btn {
+  border-color: #d3dbe0;
+  color: #fff;
+  background: transparent;
+  transition: none;
+}
+
+.price-comparison-link .btn:hover {
+  transform: none;
+  border-color: #d3dbe0;
+  color: #fff;
+  background: transparent;
+}
+
 .about-more-link {
   margin-top: 25px;
 }

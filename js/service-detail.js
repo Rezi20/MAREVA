@@ -194,7 +194,7 @@
 
     document.getElementById('serviceDetail').innerHTML = `
       <div class="wrap">
-        <a class="service-back" href="index.html#services">${currentLanguage === 'sq' ? '← Kthehu te shërbimet' : '← Back to services'}</a>
+        <a class="service-back" href="../index.html#services">${currentLanguage === 'sq' ? '← Kthehu te shërbimet' : '← Back to services'}</a>
         <div class="service-detail-grid">
           <div class="service-detail-copy">
             <div class="kicker">${currentLanguage === 'sq' ? 'Shërbimet tona' : 'Our services'}</div>
@@ -203,7 +203,7 @@
             <h2>${currentLanguage === 'sq' ? 'Si mund të të ndihmojmë' : 'How we can help'}</h2>
             <ul class="service-detail-list">${service.highlights.map(item => `<li>${item[index]}</li>`).join('')}</ul>
             <div class="actions">
-              <a class="btn btn-ghost" href="index.html#services">${currentLanguage === 'sq' ? 'Shiko të gjitha shërbimet' : 'Explore all services'}</a>
+              <a class="btn btn-ghost" href="../index.html#services">${currentLanguage === 'sq' ? 'Shiko të gjitha shërbimet' : 'Explore all services'}</a>
             </div>
           </div>
           <div class="service-detail-visual">
