@@ -290,7 +290,48 @@
     return [`${tx('m_name')}: ${d.get('name')}`, `${tx('m_email')}: ${d.get('email')}`, `${tx('m_phone')}: ${d.get('phone') || tx('m_none')}`, `${tx('m_biz')}: ${d.get('business') || tx('m_none')}`, `${tx('m_service')}: ${selLabel(d.get('service'))}`, '', `${tx('m_msg')}:`, d.get('message')].join('\n');
   }
   function contactValid(f) { if (f.elements.website.value) return false; if (!f.reportValidity()) { return false } return true }
-  $('#contactForm').addEventListener('submit', e => { e.preventDefault(); const f = e.target; if (!contactValid(f)) return; const d = new FormData(f); deliver(`MAREVA ${tx('m_enq')}: ${selLabel(d.get('service'))}`, contactMessage(f), { name: d.get('name'), email: d.get('email'), phone: d.get('phone') }) });
+
+  $('#contactForm').addEventListener('submit', async e => {
+    e.preventDefault();
+
+    const f = e.target;
+    if (!contactValid(f)) return;
+
+    const d = new FormData(f);
+    const button = f.querySelector('button[type="submit"]');
+    const originalText = button.textContent;
+
+    button.disabled = true;
+    button.textContent = lang === 'sq' ? 'Duke dërguar...' : 'Sending...';
+
+    try {
+      const firebase = await window.marevaFirebaseReady;
+
+      await firebase.saveInquiry({
+        name: d.get('name').trim(),
+        email: d.get('email').trim(),
+        phone: d.get('phone').trim(),
+        business: d.get('business').trim(),
+        service: selLabel(d.get('service')),
+        message: d.get('message').trim()
+      });
+
+      toast(tx('t_sent'));
+      f.reset();
+      fillSelects();
+
+    } catch (error) {
+      console.error('Firestore submission error:', error);
+
+      toast(lang === 'sq'
+        ? 'Dërgimi dështoi. Ju lutemi provoni përsëri.'
+        : 'Submission failed. Please try again.');
+
+    } finally {
+      button.disabled = false;
+      button.textContent = originalText;
+    }
+  });
   $('#waSend').addEventListener('click', () => { const f = $('#contactForm'); if (contactValid(f)) waOpen(contactMessage(f)) });
   function setTab(t) { $$('[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === t)); $('#contactForm').hidden = t !== 'msg'; $('#bookForm').hidden = t !== 'book' }
   $$('[data-tab]').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
@@ -325,7 +366,49 @@
     return [tx('m_book'), '', `${tx('m_date')}: ${dt.toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} (${B.day})`, `${tx('m_time')}: ${B.slot} (Europe/Tirane)`, `${tx('m_name')}: ${d.get('name')}`, `${tx('m_email')}: ${d.get('email')}`, `${tx('m_service')}: ${selLabel(d.get('service'))}`].join('\n');
   }
   function bookValid(f) { if (f.elements.website.value) return false; if (!B.day || !B.slot) { toast(tx('t_pick')); return false } return f.reportValidity() }
-  $('#bookForm').addEventListener('submit', e => { e.preventDefault(); const f = e.target; if (!bookValid(f)) return; const d = new FormData(f); deliver(`MAREVA ${tx('m_book')}: ${B.day} ${B.slot}`, bookMessage(f), { name: d.get('name'), email: d.get('email'), day: B.day, slot: B.slot }) });
+  $('#bookForm').addEventListener('submit', async e => {
+    e.preventDefault();
+
+    const f = e.target;
+    if (!bookValid(f)) return;
+
+    const d = new FormData(f);
+    const button = f.querySelector('button[type="submit"]');
+    const originalText = button.textContent;
+
+    button.disabled = true;
+    button.textContent = lang === 'sq' ? 'Duke dërguar...' : 'Sending...';
+
+    try {
+      const firebase = await window.marevaFirebaseReady;
+
+      await firebase.saveBooking({
+        name: d.get('name').trim(),
+        email: d.get('email').trim(),
+        date: B.day,
+        time: B.slot,
+        service: $('#btopic').selectedOptions[0]?.textContent.trim() || '',
+        message: ''
+      });
+
+      toast(lang === 'sq'
+        ? 'Rezervimi u dërgua me sukses!'
+        : 'Your booking was submitted successfully!');
+
+      f.reset();
+
+    } catch (error) {
+      console.error('Firebase booking error:', error);
+
+      toast(lang === 'sq'
+        ? 'Rezervimi dështoi. Ju lutemi provoni përsëri.'
+        : 'Booking failed. Please try again.');
+
+    } finally {
+      button.disabled = false;
+      button.textContent = originalText;
+    }
+  });
   $('#waBook').addEventListener('click', () => { const f = $('#bookForm'); if (bookValid(f)) waOpen(bookMessage(f)) });
 
   /* ============ reveal on scroll ============ */

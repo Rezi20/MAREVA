@@ -10,7 +10,17 @@
   <title>MAREVA — Digital, made purposeful.</title>
   <link rel="icon" type="image/png" href="assets/logoM.png">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4Y4KKGV4CW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-4Y4KKGV4CW');
+  </script>
 </head>
+
 <body class="has-fab">
   <div class="digital-overlay" id="promoPopup" hidden>
     <div class="digital-popup" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
@@ -20,7 +30,9 @@
         <div class="digital-badge"><span class="status-dot"></span> EXCLUSIVE NEW CLIENT OFFER</div>
         <p class="digital-intro">YOUR BUSINESS. YOUR NEXT LEVEL.</p>
         <h2 id="promoTitle">GO <span>DIGITAL.</span></h2>
-        <div class="discount-box"><span class="discount-number">20</span><div class="discount-side"><strong>%</strong><small>OFF</small></div></div>
+        <div class="discount-box"><span class="discount-number">20</span>
+          <div class="discount-side"><strong>%</strong><small>OFF</small></div>
+        </div>
         <h3>YOUR FIRST DIGITAL PROJECT</h3>
         <p class="promo-countdown-label">UNTIL 25 DECEMBER</p>
         <div class="promo-countdown" id="promoCountdown" role="timer" aria-label="Time remaining until December 25">
@@ -75,7 +87,8 @@
         </div>
         <div class="hero-art hero-art-image">
           <!-- Replace homepage photo.png to change the homepage visual. -->
-          <img class="hero-image" src="assets/homepage photo.png" alt="Website and mobile designs with an enquiry automation workflow">
+          <img class="hero-image" src="assets/homepage photo.png"
+            alt="Website and mobile designs with an enquiry automation workflow">
         </div>
       </div>
     </section>
@@ -157,7 +170,8 @@
             quotes depend on features, content and integrations.</p>
         </div>
         <div class="price-grid" id="priceGrid"></div>
-        <div class="price-comparison-link"><a class="btn btn-ghost" href="html/pricing-compare.html" data-i18n="pc_compare">Compare plans in detail</a></div>
+        <div class="price-comparison-link"><a class="btn btn-ghost" href="html/pricing-compare.html"
+            data-i18n="pc_compare">Compare plans in detail</a></div>
         <p class="price-note"><span data-i18n="pc_note">Need design-only work, maintenance or a small automation? We can
             scope individual services too.</span> <a href="#finder" style="color:var(--gold2);font-weight:700"
             data-i18n="pc_quiz">Not sure which one? Take the quick quiz →</a></p>
@@ -202,11 +216,13 @@
             <div class="about-panel-face about-panel-front" id="aboutPanelFront">
               <div class="kicker" data-i18n="ab_k1">A little about Mareva</div>
               <h3 data-i18n="ab_h3">Technology should make business feel simpler.</h3>
-              <p data-i18n="ab_p1">We combine design and practical technology to create digital experiences that feel clear,
+              <p data-i18n="ab_p1">We combine design and practical technology to create digital experiences that feel
+                clear,
                 useful and ready to grow.</p>
             </div>
             <div class="about-panel-face about-panel-back" id="aboutPanelBack" aria-hidden="true">
-              <img src="assets/business card.png" alt="MAREVA navy-and-gold business card mockup" loading="lazy" decoding="async">
+              <img src="assets/business card.png" alt="MAREVA navy-and-gold business card mockup" loading="lazy"
+                decoding="async">
             </div>
           </div>
         </div>
@@ -222,11 +238,13 @@
             need a clearer experience and which small improvements can make a meaningful difference. From the first
             conversation to launch, we keep the process collaborative, transparent and focused on outcomes.</p>
           <p data-i18n="ab_p5">We believe good digital work should feel considered, dependable and easy to use.
-            The result is not just a polished online presence, but a practical foundation your business can build on.</p>
+            The result is not just a polished online presence, but a practical foundation your business can build on.
+          </p>
           <div class="values"><span class="value" data-i18n="ab_v1">Purposeful design</span><span class="value"
               data-i18n="ab_v2">Practical technology</span><span class="value" data-i18n="ab_v3">Built to evolve</span>
           </div>
-          <a class="btn btn-gold about-more-link" href="html/about.html" data-i18n="ab_learn">Discover more about MAREVA</a>
+          <a class="btn btn-gold about-more-link" href="html/about.html" data-i18n="ab_learn">Discover more about
+            MAREVA</a>
         </div>
       </div>
     </section>
@@ -276,9 +294,11 @@
                 id="message" name="message" data-i18n-ph="ph_msg" placeholder="What would you like to build or improve?"
                 required></textarea></div>
             <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <div class="field full btn-row"><button class="btn btn-gold" type="submit" data-i18n="btn_email">Send</button>
+            <div class="field full btn-row"><button class="btn btn-gold" type="submit"
+                data-i18n="btn_email">Send</button>
               <button class="btn btn-ghost" type="button" id="waSend" data-i18n="btn_wa" hidden>Send
-                on WhatsApp</button></div>
+                on WhatsApp</button>
+            </div>
             <p class="form-note" id="formNote"></p>
           </form>
           <form class="contact-form" id="bookForm" hidden novalidate>
@@ -315,30 +335,33 @@
         <div class="footer-cols">
           <div class="footer-col">
             <h4 data-i18n="ft_c1">Explore</h4><a href="#services" data-i18n="nav_services">Services</a><a
-              href="#industries" data-i18n="nav_industries">Industries</a><a href="#work" data-i18n="nav_work">Our work</a><a
-              href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#about" data-i18n="nav_about">About us</a><a
-              href="#contact" data-i18n="nav_contact">Contact us</a>
+              href="#industries" data-i18n="nav_industries">Industries</a><a href="#work" data-i18n="nav_work">Our
+              work</a><a href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#about" data-i18n="nav_about">About
+              us</a><a href="#contact" data-i18n="nav_contact">Contact us</a>
           </div>
           <div class="footer-col">
-            <h4 data-i18n="ft_c4">Quick links</h4><a href="html/about.html" data-i18n="ft_about_more">About MAREVA in detail</a><a
-              href="html/pricing-compare.html" data-i18n="ft_plans_more">Compare plans</a><a
-              href="html/work-detail.html?project=hospitality" data-i18n="ft_project_hospitality">Hospitality concept</a><a
-              href="html/work-detail.html?project=appointments" data-i18n="ft_project_appointments">Appointment platform</a><a
+            <h4 data-i18n="ft_c4">Quick links</h4><a href="html/about.html" data-i18n="ft_about_more">About MAREVA in
+              detail</a><a href="html/pricing-compare.html" data-i18n="ft_plans_more">Compare plans</a><a
+              href="html/work-detail.html?project=hospitality" data-i18n="ft_project_hospitality">Hospitality
+              concept</a><a href="html/work-detail.html?project=appointments"
+              data-i18n="ft_project_appointments">Appointment platform</a><a
               href="html/work-detail.html?project=restaurant" data-i18n="ft_project_restaurant">Restaurant concept</a><a
-              href="html/work-detail.html?project=brand-identity" data-i18n="ft_project_brand">Brand identity concept</a>
+              href="html/work-detail.html?project=brand-identity" data-i18n="ft_project_brand">Brand identity
+              concept</a>
           </div>
           <div class="footer-col">
-            <h4 data-i18n="ft_c2">Services</h4><a href="html/service.html?service=web" data-i18n="ft_web">Website development</a><a
-              href="html/service.html?service=auto" data-i18n="ft_auto">Business automation</a><a
+            <h4 data-i18n="ft_c2">Services</h4><a href="html/service.html?service=web" data-i18n="ft_web">Website
+              development</a><a href="html/service.html?service=auto" data-i18n="ft_auto">Business automation</a><a
               href="html/service.html?service=plat" data-i18n="ft_plat">Digital platforms</a><a
               href="html/service.html?service=crm" data-i18n="ft_crm">CRM solutions</a><a
               href="html/service.html?service=brand" data-i18n="ft_design">Brand &amp; visual design</a><a
               href="html/service.html?service=support" data-i18n="ft_support">Ongoing support</a>
           </div>
           <div class="footer-col">
-            <h4 data-i18n="ft_c3">Connect</h4><a href="#quote" data-i18n="ft_start">Start a project</a><a class="wa-only wa-link" hidden target="_blank"
-              rel="noopener">WhatsApp</a><a href="https://www.instagram.com/marevadigitals/" target="_blank"
-              rel="noopener noreferrer" data-i18n="ft_instagram">Instagram</a>
+            <h4 data-i18n="ft_c3">Connect</h4><a href="#quote" data-i18n="ft_start">Start a project</a><a
+              class="wa-only wa-link" hidden target="_blank" rel="noopener">WhatsApp</a><a
+              href="https://www.instagram.com/marevadigitals/" target="_blank" rel="noopener noreferrer"
+              data-i18n="ft_instagram">Instagram</a>
           </div>
         </div>
       </div>
@@ -353,8 +376,8 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <a class="instagram-fab" href="https://www.instagram.com/marevadigitals/" target="_blank"
-    rel="noopener noreferrer" aria-label="Visit MAREVA on Instagram" title="Instagram">
+  <a class="instagram-fab" href="https://www.instagram.com/marevadigitals/" target="_blank" rel="noopener noreferrer"
+    aria-label="Visit MAREVA on Instagram" title="Instagram">
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <rect x="3" y="3" width="18" height="18" rx="5"></rect>
       <circle cx="12" cy="12" r="4"></circle>
@@ -376,6 +399,52 @@
 
   <script src="js/site-data.js" defer></script>
   <script src="js/script.js" defer></script>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+    // Firebase configuration
+    const firebaseConfig = {
+      apiKey: "YOUR_EXISTING_API_KEY",
+      authDomain: "mareva-b0d39.firebaseapp.com",
+      projectId: "mareva-b0d39",
+      storageBucket: "mareva-b0d39.firebasestorage.app",
+      messagingSenderId: "1032399816829",
+      appId: "1:1032399816829:web:414e71e8cc88bc0bdac914"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // Make the submission function available to script.js
+    window.marevaFirebaseReady = Promise.resolve({
+      saveInquiry: async (data) => {
+        return await addDoc(collection(db, "inquiries"), {
+          ...data,
+          status: "New",
+          createdAt: serverTimestamp()
+        });
+      },
+      saveBooking: async (data) => {
+        return await addDoc(collection(db, "bookings"), {
+          ...data,
+          status: "New",
+          createdAt: serverTimestamp()
+        });
+      }
+    });
+
+    console.log("MAREVA Firebase initialized successfully.");
+  </script>
+
 </body>
 
 </html>
