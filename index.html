@@ -439,7 +439,15 @@
           status: "New",
           createdAt: serverTimestamp()
         });
-      }
+      },
+
+      saveProjectRequest: async (data) => {
+  return await addDoc(collection(db, "project_requests"), {
+    ...data,
+    status: "New",
+    createdAt: serverTimestamp()
+  });
+},
     });
 
     console.log("MAREVA Firebase initialized successfully.");

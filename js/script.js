@@ -267,7 +267,70 @@
     return [`${tx('m_quote')}`, '', ...(Q.plan ? [`${tx('m_plan')}: ${Q.plan}`, ''] : []), `${tx('m_name')}: ${c.name}`, `${tx('m_email')}: ${c.email}`, `${tx('m_phone')}: ${c.phone || tx('m_none')}`, `${tx('m_biz')}: ${c.business || tx('m_none')}`, '', ...summaryLines().map(l => `- ${l}`), c.notes ? `\n${tx('m_notes')}: ${c.notes}` : ''].join('\n');
   }
   function quoteValid() { const f = $('#quoteForm'); if (!f) return false; if (f.elements.website.value) return false; if (!f.reportValidity()) { return false } return true }
-  $('#wizMain').addEventListener('submit', e => { if (e.target.id !== 'quoteForm') return; e.preventDefault(); if (!quoteValid()) return; const subject = `MAREVA ${tx('m_quote')}${Q.plan ? ` - ${Q.plan}` : ''}`; deliver(subject, quoteMessage(), { name: Q.c.name, email: Q.c.email }) });
+
+  $('#wizMain').addEventListener('submit', async e => {
+    if (e.target.id !== 'quoteForm') return;
+
+    e.preventDefault();
+    if (!quoteValid()) return;
+
+    const f = e.target;
+    const button = f.querySelector('button[type="submit"]');
+    const originalText = button.textContent;
+
+    button.disabled = true;
+    button.textContent = lang === 'sq' ? 'Duke dërguar...' : 'Sending...';
+
+    try {
+      const firebase = await window.marevaFirebaseReady;
+
+      await firebase.saveProjectRequest({
+        name: Q.c.name.trim(),
+        email: Q.c.email.trim(),
+        phone: Q.c.phone.trim(),
+        business: Q.c.business.trim(),
+
+        plan: Q.plan || '',
+        services: [...Q.svc].map(svcName),
+        features: FEATS
+          .filter(([k]) => Q.feat.has(k))
+          .map(([, t]) => L(t)),
+
+        pages: hasSite() ? Q.pages : 0,
+        languages: (hasSite() || Q.svc.has('plat')) ? Q.langs : 0,
+
+        rush: Q.rush,
+        care: Q.care,
+        notes: Q.c.notes.trim()
+      });
+
+      toast(lang === 'sq'
+        ? 'Kërkesa u dërgua me sukses!'
+        : 'Your project request was submitted successfully!');
+
+      Q.c = {
+        name: '',
+        email: '',
+        phone: '',
+        business: '',
+        notes: ''
+      };
+
+      resetQ();
+
+    } catch (error) {
+      console.error('Project request error:', error);
+
+      toast(lang === 'sq'
+        ? 'Dërgimi dështoi. Ju lutemi provoni përsëri.'
+        : 'Submission failed. Please try again.');
+
+    } finally {
+      button.disabled = false;
+      button.textContent = originalText;
+    }
+  });
+
   $('#wizMain').addEventListener('click', e => { if (e.target.id === 'quoteWa' && quoteValid()) waOpen(quoteMessage()) });
 
   /* ============ sending (endpoint → mailto fallback / WhatsApp) ============ */
